@@ -1,8 +1,8 @@
 {
-  "name": "posterpop-landing",
+  "name": "lp-voxa-greenlife-b2b",
   "version": "1.0.0",
   "private": true,
-  "description": "PosterPop landing page — static site served by a tiny Express server (Railway-ready).",
+  "description": "Voxa Greenlife B2B — landing page distributor baterai sepeda listrik. Static site served by Express, Railway-ready.",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
