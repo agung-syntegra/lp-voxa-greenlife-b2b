@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Voxa Greenlife — Distributor Baterai Sepeda Listrik B2B</title>
-<meta name="description" content="Suplai baterai LFP, NMC, dan SLA berkualitas untuk toko, bengkel, distributor, dan fleet operator sepeda listrik. Stok ready, garansi resmi, kirim se-Indonesia." />
+<title>Baterai Greenlife 12V — Ganti Baterai Sepeda Listrik yang Cocok | VOXA</title>
+<meta name="description" content="Baterai Greenlife 12V untuk sepeda listrik: pilihan 12AH hingga 20AH, tersedia varian 3kg, 3,4kg, 3,7kg, dan 5,2kg. Konsultasi gratis sebelum beli — pastikan cocok dengan sepeda listrikmu." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:ital,wght@0,600;0,900;1,600;1,900&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -21,6 +21,7 @@
   --yellow:#ffdd48;
   --leaf:#3fb968;
   --leaf-dark:#2d8f4e;
+  --danger:#c94b3b;
   --ink:#0f3a26;
   --ink-soft:#4d6659;
   --ink-mute:#7a8a82;
@@ -34,41 +35,20 @@
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
 body{
-  font-family:var(--sans);
-  color:var(--ink);
-  background:var(--cream);
-  -webkit-font-smoothing:antialiased;
-  text-rendering:optimizeLegibility;
-  line-height:1.5;
+  font-family:var(--sans);color:var(--ink);background:var(--cream);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;line-height:1.5;
 }
 img,svg{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 
-/* ---------- NAV ---------- */
-.nav{
-  position:sticky;top:0;z-index:50;
-  background:rgba(238,243,230,.85);
-  backdrop-filter:saturate(140%) blur(10px);
-  border-bottom:1px solid rgba(15,58,38,.08);
-}
+/* NAV */
+.nav{position:sticky;top:0;z-index:50;background:rgba(238,243,230,.85);backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid rgba(15,58,38,.08)}
 .nav-in{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
 .logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em;font-size:18px}
-.logo-mark{
-  width:28px;height:28px;border-radius:8px;
-  background:var(--forest);position:relative;overflow:hidden;
-  display:grid;place-items:center;color:var(--amber);
-  font-family:var(--display);font-weight:800;font-size:16px;line-height:1;letter-spacing:-.02em;
-}
+.logo-mark{width:28px;height:28px;border-radius:8px;background:var(--forest);display:grid;place-items:center;color:var(--amber);font-family:var(--display);font-weight:800;font-size:16px;line-height:1;letter-spacing:-.02em}
 .nav-cta{display:flex;gap:10px;align-items:center}
-.btn{
-  display:inline-flex;align-items:center;gap:8px;
-  padding:11px 18px;border-radius:999px;
-  font-weight:600;font-size:14.5px;letter-spacing:-.005em;
-  border:1px solid transparent;cursor:pointer;
-  transition:transform .15s ease,background .2s ease,box-shadow .2s ease,color .2s;
-  white-space:nowrap;
-}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;font-weight:600;font-size:14.5px;letter-spacing:-.005em;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,background .2s ease,box-shadow .2s ease,color .2s;white-space:nowrap}
 .btn:hover{transform:translateY(-1px)}
 .btn-primary{background:var(--amber);color:var(--forest);box-shadow:0 6px 18px -6px rgba(242,185,28,.55)}
 .btn-primary:hover{background:var(--amber-dark)}
@@ -76,314 +56,158 @@ a{color:inherit;text-decoration:none}
 .btn-ghost:hover{background:rgba(15,58,38,.06)}
 .btn-ghost-dark{background:transparent;color:#fff;border-color:rgba(255,255,255,.22)}
 .btn-ghost-dark:hover{background:rgba(255,255,255,.08)}
+.btn-wa{background:#25d366;color:#fff;box-shadow:0 6px 18px -6px rgba(37,211,102,.5)}
+.btn-wa:hover{background:#1ba851;color:#fff}
 .btn-lg{padding:14px 22px;font-size:15px}
 .btn .arrow{transition:transform .2s ease}
 .btn:hover .arrow{transform:translateX(3px)}
 
-/* ---------- HERO ---------- */
-.hero{
-  background:var(--forest);
-  color:#fff;
-  border-radius:0 0 28px 28px;
-  padding:76px 0 96px;
-  position:relative;overflow:hidden;
-}
-.hero::before{
-  content:"";position:absolute;inset:0;
-  background:
-    radial-gradient(1200px 500px at 80% -10%, rgba(242,185,28,.10), transparent 60%),
-    radial-gradient(900px 400px at 0% 110%, rgba(63,185,104,.14), transparent 60%);
-  pointer-events:none;
-}
-.eyebrow{
-  display:inline-flex;align-items:center;gap:8px;
-  font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;
-  color:rgba(255,255,255,.78);
-  background:rgba(255,255,255,.06);
-  border:1px solid rgba(255,255,255,.12);
-  padding:6px 12px;border-radius:999px;
-}
+/* HERO */
+.hero{background:var(--forest);color:#fff;border-radius:0 0 28px 28px;padding:76px 0 80px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(1200px 500px at 80% -10%, rgba(242,185,28,.10), transparent 60%),radial-gradient(900px 400px at 0% 110%, rgba(63,185,104,.14), transparent 60%);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .95fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.78);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);padding:6px 12px;border-radius:999px}
 .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(242,185,28,.18)}
-h1.hero-title{
-  font-family:var(--display);
-  font-weight:800;
-  font-size:clamp(52px,8.4vw,116px);
-  line-height:.92;letter-spacing:-.045em;
-  margin:22px 0 0;
-}
+h1.hero-title{font-family:var(--display);font-weight:800;font-size:clamp(38px,5.2vw,64px);line-height:1;letter-spacing:-.04em;margin:22px 0 0}
 .hero-title em{font-style:normal;color:var(--amber)}
-.hero-title .under{
-  background:linear-gradient(transparent 62%, rgba(255,221,72,.35) 62%);
-  padding:0 .05em;
-}
-.hero-sub{
-  margin-top:22px;max-width:640px;
-  color:rgba(255,255,255,.82);font-size:18px;line-height:1.55;
-}
+.hero-title .under{background:linear-gradient(transparent 62%, rgba(255,221,72,.35) 62%);padding:0 .05em}
+.hero-sub{margin-top:22px;color:rgba(255,255,255,.82);font-size:17px;line-height:1.6}
+.hero-sub + .hero-sub{margin-top:14px}
 .hero-ctas{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
-.hero-tag{
-  margin-top:38px;display:inline-flex;gap:10px;align-items:center;
-  color:rgba(255,255,255,.62);font-size:13px;
-}
-.hero-tag .line{height:1px;width:36px;background:rgba(255,255,255,.25)}
+.hero-tag{margin-top:30px;color:rgba(255,255,255,.62);font-size:13px}
+.hero-visual{position:relative;display:flex;align-items:flex-end;justify-content:center;gap:14px;padding:12px}
+.battery{position:relative;background:linear-gradient(180deg,#1a4a30 0%,#0a2818 100%);border-radius:14px;box-shadow:inset 0 -14px 0 rgba(0,0,0,.28),inset 0 2px 0 rgba(255,255,255,.08),0 24px 40px -20px rgba(0,0,0,.4)}
+.battery::before{content:"";position:absolute;left:32%;right:32%;top:-8%;height:9%;background:#c9a45b;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.battery .brand{position:absolute;top:16%;left:12%;right:12%;background:var(--amber);color:var(--forest);font-family:var(--display);font-weight:800;font-size:10px;text-align:center;padding:3px 6px;border-radius:999px;letter-spacing:-.01em}
+.battery .spec{position:absolute;bottom:14%;left:10%;right:10%;color:#fff;font-family:var(--mono);font-size:9px;font-weight:600;text-align:center;letter-spacing:.1em;line-height:1.4}
+.battery .wt{position:absolute;top:36%;left:10%;right:10%;color:rgba(255,255,255,.85);font-family:var(--display);font-weight:800;font-size:15px;text-align:center;letter-spacing:-.02em;line-height:1.1}
+.b-3   {width:78px;height:104px}
+.b-34  {width:82px;height:112px}
+.b-37  {width:86px;height:120px}
+.b-52  {width:100px;height:150px;background:linear-gradient(180deg,#12432b 0%,#051a10 100%)}
+.b-52::before{background:var(--amber)}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-visual{padding-top:20px}}
+@media (max-width:520px){.b-3,.b-34,.b-37{width:64px;height:88px}.b-52{width:82px;height:126px}}
 
-/* ---------- SECTION BASE ---------- */
+/* SECTION BASE */
 section{padding:96px 0}
 .section-head{max-width:760px;margin-bottom:56px}
-.kicker{
-  font-family:var(--mono);font-size:12px;letter-spacing:.14em;
-  color:var(--ink-mute);text-transform:uppercase;
-}
-.h2{
-  font-family:var(--display);font-weight:800;
-  font-size:clamp(40px,5.6vw,76px);
-  line-height:.94;letter-spacing:-.04em;
-  margin:14px 0 16px;
-}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--ink-mute);text-transform:uppercase}
+.h2{font-family:var(--display);font-weight:800;font-size:clamp(34px,4.4vw,58px);line-height:1.02;letter-spacing:-.035em;margin:14px 0 16px}
 .h2 em{font-style:normal;color:var(--leaf-dark)}
-.lede{color:var(--ink-soft);font-size:17px;max-width:640px}
-
-/* ---------- ONE-INPUT / THREE-OUTPUT ---------- */
+.h2 .amber{color:var(--amber-dark)}
+.lede{color:var(--ink-soft);font-size:17px;max-width:660px}
 .sec-cream{background:var(--cream)}
-.sec-grid{
-  position:relative;
-  background:
-    linear-gradient(rgba(15,58,38,.05) 1px, transparent 1px) 0 0/48px 48px,
-    linear-gradient(90deg, rgba(15,58,38,.05) 1px, transparent 1px) 0 0/48px 48px,
-    var(--cream-2);
-}
-.flow{
-  display:grid;grid-template-columns:1fr 1.4fr;gap:44px;align-items:center;
-}
-.flow-in{
-  background:#fff;border:1px solid var(--line);border-radius:22px;
-  padding:22px;box-shadow:0 20px 40px -30px rgba(15,58,38,.25);
-}
-.flow-in .label{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--ink-mute);text-transform:uppercase;margin-bottom:12px}
-.flow-in .photo{
-  aspect-ratio:1/1;border-radius:14px;overflow:hidden;
-  background:linear-gradient(135deg,#dfe8d3 0%,#c4d3b4 100%);
-  position:relative;
-}
-.flow-in .photo::before{
-  content:"";position:absolute;inset:22% 20% 22% 20%;
-  background:linear-gradient(180deg,#1a4a30 0%,#0a2818 100%);
-  border-radius:10px;
-  box-shadow:inset 0 -8px 0 rgba(0,0,0,.18), inset 0 2px 0 rgba(255,255,255,.08);
-}
-.flow-in .photo::after{
-  content:"";position:absolute;left:34%;right:34%;top:16%;height:6%;
-  background:#c9a45b;border-radius:2px;
-}
-.flow-out{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.out-card{
-  background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;
-  transition:transform .2s ease,box-shadow .2s ease;
-}
-.out-card:hover{transform:translateY(-4px);box-shadow:0 24px 40px -28px rgba(15,58,38,.35)}
-.out-card .mock{
-  aspect-ratio:1/1;border-radius:12px;margin-bottom:14px;position:relative;overflow:hidden;
-}
-.mock-photo{background:linear-gradient(135deg,#f6f9f1 0%,#e6ecdc 100%)}
-.mock-photo::before{
-  content:"";position:absolute;inset:14% 20% 14% 20%;background:#fff;border-radius:6px;
-  box-shadow:0 8px 20px -12px rgba(15,58,38,.35);
-}
-.mock-photo::after{
-  content:"";position:absolute;left:26%;right:26%;top:24%;height:5px;background:var(--forest);border-radius:2px;
-  box-shadow:0 10px 0 rgba(15,58,38,.6), 0 20px 0 rgba(15,58,38,.3), 0 30px 0 rgba(15,58,38,.3);
-}
-.mock-poster{background:var(--forest);color:#fff}
-.mock-poster::before{
-  content:"PDF";position:absolute;top:12px;left:12px;
-  font-family:var(--mono);font-weight:600;font-size:10px;letter-spacing:.14em;
-  background:var(--amber);color:var(--forest);padding:4px 8px;border-radius:999px;
-}
-.mock-poster::after{
-  content:"";position:absolute;inset:34% 24% 22% 24%;background:linear-gradient(180deg,#1a4a30 0%,#0a2818 100%);border-radius:8px;
-  box-shadow:inset 0 -10px 0 rgba(0,0,0,.2);
-}
-.mock-poster .price{
-  position:absolute;left:16px;right:16px;bottom:14px;
-  font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:-.02em;color:var(--amber);
-}
-.mock-banner{background:var(--leaf-dark)}
-.mock-banner::before{
-  content:"";position:absolute;left:14%;top:22%;bottom:22%;width:32%;
-  background:linear-gradient(180deg,#1a4a30 0%,#0a2818 100%);border-radius:8px;
-  box-shadow:inset 0 -8px 0 rgba(0,0,0,.2);
-}
-.mock-banner::after{
-  content:"";position:absolute;right:14%;top:22%;bottom:22%;width:32%;
-  background:linear-gradient(180deg,#2a5c42 0%,#12432b 100%);border-radius:8px;
-  box-shadow:inset 0 -8px 0 rgba(0,0,0,.2);
-}
-.mock-banner .cta{
-  position:absolute;right:8%;bottom:8%;background:var(--amber);color:var(--forest);
-  padding:5px 10px;border-radius:8px;font-size:10px;font-weight:700;letter-spacing:-.005em;
-}
-.out-card h4{margin:0 0 4px;font-size:16px;letter-spacing:-.005em}
-.out-card p{margin:0;font-size:13.5px;color:var(--ink-mute)}
-
-@media (max-width:900px){
-  .flow{grid-template-columns:1fr}
-  .flow-out{grid-template-columns:repeat(3,1fr)}
-}
-@media (max-width:560px){
-  .flow-out{grid-template-columns:1fr}
-}
-
-/* ---------- 3 MODE UTAMA ---------- */
 .sec-white{background:var(--cream-2)}
-.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.mode{
-  background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;
-  display:flex;flex-direction:column;gap:16px;position:relative;overflow:hidden;
-}
-.mode .num{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--ink-mute)}
-.mode h3{font-family:var(--display);font-weight:800;font-size:28px;letter-spacing:-.03em;margin:0;line-height:1}
-.mode p{margin:0;color:var(--ink-soft);font-size:14.5px}
-.mode .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
-.chip{
-  font-family:var(--mono);font-size:11px;letter-spacing:.06em;
-  background:var(--green-soft);color:var(--leaf-dark);padding:5px 10px;border-radius:999px;
-}
-.mode .preview{
-  aspect-ratio:16/10;border-radius:14px;background:var(--cream);position:relative;overflow:hidden;
-  border:1px solid var(--line);
-}
-.mode-1 .preview::before{content:"";position:absolute;inset:22% 34% 18% 34%;background:linear-gradient(180deg,#12432b 0%,#051a10 100%);border-radius:8px;box-shadow:inset 0 -8px 0 rgba(0,0,0,.25)}
-.mode-1 .preview::after{content:"LFP";position:absolute;top:12px;left:14px;font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.14em;background:var(--leaf);color:var(--forest);padding:3px 8px;border-radius:999px}
-.mode-2 .preview{background:var(--forest)}
-.mode-2 .preview::before{content:"";position:absolute;inset:22% 34% 18% 34%;background:linear-gradient(180deg,#b8c4cf 0%,#5a6b7a 100%);border-radius:8px;box-shadow:inset 0 -8px 0 rgba(0,0,0,.25)}
-.mode-2 .preview::after{content:"NMC";position:absolute;top:12px;left:14px;font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.14em;background:var(--amber);color:var(--forest);padding:3px 8px;border-radius:999px}
-.mode-3 .preview{background:var(--forest-2)}
-.mode-3 .preview::before{content:"";position:absolute;inset:22% 34% 18% 34%;background:linear-gradient(180deg,#6b7580 0%,#3a4048 100%);border-radius:6px;box-shadow:inset 0 -8px 0 rgba(0,0,0,.3)}
-.mode-3 .preview::after{content:"SLA";position:absolute;top:12px;left:14px;font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.14em;background:var(--yellow);color:var(--forest);padding:3px 8px;border-radius:999px}
-@media (max-width:900px){.modes{grid-template-columns:1fr}}
-
-/* ---------- SHOWCASE ---------- */
-.showcase-block{margin-top:56px}
-.showcase-block + .showcase-block{margin-top:56px}
-.showcase-head{margin-bottom:22px;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.showcase-head .k{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:6px}
-.showcase-head h3{font-family:var(--display);font-weight:800;font-size:34px;line-height:1;margin:0;letter-spacing:-.035em}
-.showcase-head p{margin:0;color:var(--ink-soft);font-size:14.5px;max-width:520px}
-.grid-6{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
-@media (max-width:1000px){.grid-6{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:560px){.grid-6{grid-template-columns:repeat(2,1fr)}}
-.tile{
-  aspect-ratio:1/1;border-radius:16px;overflow:hidden;position:relative;
-  background:#fff;border:1px solid var(--line);
-}
-.tile .name{
-  position:absolute;left:10px;bottom:10px;right:10px;
-  font-size:11px;color:#fff;background:rgba(0,0,0,.35);
-  padding:5px 8px;border-radius:8px;backdrop-filter:blur(4px);
-  font-weight:600;letter-spacing:-.005em;
-}
-.pack{position:absolute;inset:26% 26% 20% 26%;border-radius:10px;box-shadow:inset 0 -10px 0 rgba(0,0,0,.2), inset 0 2px 0 rgba(255,255,255,.08)}
-.pack.lfp{background:linear-gradient(180deg,#12432b 0%,#051a10 100%)}
-.pack.nmc{background:linear-gradient(180deg,#b8c4cf 0%,#5a6b7a 100%)}
-.pack.sla{background:linear-gradient(180deg,#6b7580 0%,#3a4048 100%)}
-.pack::after{content:"";position:absolute;left:30%;right:30%;top:-10%;height:14%;background:#c9a45b;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
-.tile .spec{
-  position:absolute;top:10px;right:10px;
-  font-family:var(--mono);font-size:9.5px;font-weight:600;letter-spacing:.06em;
-  background:var(--amber);color:var(--forest);
-  padding:3px 7px;border-radius:999px;
-}
-.tile.photo{background:linear-gradient(135deg,#eef3e6 0%,#d4e2c4 100%)}
-.tile.poster{background:var(--forest)}
-.tile.poster .name{background:rgba(255,255,255,.15)}
-.tile.banner{background:var(--forest-2)}
-.tile.banner .name{background:rgba(255,255,255,.15)}
-
-/* ---------- USE-CASES CHIPS ---------- */
+.sec-grid{position:relative;background:linear-gradient(rgba(15,58,38,.05) 1px, transparent 1px) 0 0/48px 48px,linear-gradient(90deg, rgba(15,58,38,.05) 1px, transparent 1px) 0 0/48px 48px,var(--cream-2)}
 .sec-forest{background:var(--forest);color:#fff;border-radius:28px 28px 0 0}
 .sec-forest .kicker{color:rgba(255,255,255,.65)}
 .sec-forest .h2{color:#fff}
 .sec-forest .h2 em{color:var(--amber)}
 .sec-forest .lede{color:rgba(255,255,255,.75)}
-.usecases{
-  display:flex;flex-wrap:wrap;gap:12px;margin-top:12px;
-}
-.usecase{
-  font-family:var(--display);font-weight:700;font-size:20px;line-height:1;letter-spacing:-.02em;
-  padding:14px 22px;border-radius:999px;border:1px solid rgba(255,255,255,.14);
-  background:rgba(255,255,255,.03);color:#fff;
-  transition:transform .15s ease,background .2s ease;
-}
-.usecase:nth-child(odd){background:rgba(255,255,255,.06)}
-.usecase.accent{background:var(--amber);color:var(--forest);border-color:transparent}
-.usecase.accent-leaf{background:var(--leaf);color:var(--forest);border-color:transparent}
-.usecase:hover{transform:translateY(-2px)}
-@media (max-width:640px){.usecase{font-size:18px;padding:11px 18px}}
 
-/* ---------- WHY ---------- */
-.why{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
-.why h2{max-width:520px}
-.why-list{display:grid;gap:18px}
-.why-item{
-  background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;
-  display:flex;gap:16px;
-}
-.why-item .ic{
-  width:36px;height:36px;border-radius:10px;flex-shrink:0;
-  background:var(--green-soft);color:var(--leaf-dark);
-  display:grid;place-items:center;font-family:var(--mono);font-weight:600;font-size:16px;
-}
-.why-item p{margin:0;color:var(--ink);font-size:15px}
-@media (max-width:900px){.why{grid-template-columns:1fr}}
+/* PROBLEM SECTION */
+.problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.problem-list{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
+.problem-list h4{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--danger);margin:0 0 18px}
+.problem-list ul{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.problem-list li{display:flex;gap:14px;align-items:flex-start;font-size:15px;line-height:1.5}
+.problem-list li::before{content:"!";flex-shrink:0;width:26px;height:26px;border-radius:50%;background:rgba(201,75,59,.12);color:var(--danger);font-weight:800;font-family:var(--display);display:grid;place-items:center;font-size:14px;margin-top:1px}
+.problem-close{margin-top:26px;background:var(--green-soft);border-left:3px solid var(--leaf-dark);border-radius:0 14px 14px 0;padding:18px 22px;color:var(--forest);font-size:15px}
+@media (max-width:900px){.problem-grid{grid-template-columns:1fr}}
 
-/* ---------- STEPS ---------- */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:8px}
-.step{
-  background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;
-  position:relative;
-}
-.step .num{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--ink-mute)}
-.step h3{font-family:var(--display);font-weight:800;font-size:26px;letter-spacing:-.03em;margin:12px 0 10px;line-height:1.02}
-.step p{margin:0;color:var(--ink-soft);font-size:14.5px}
-.step .dashed{margin-top:20px;height:1px;background:repeating-linear-gradient(90deg,var(--line) 0 6px,transparent 6px 12px)}
-@media (max-width:900px){.steps{grid-template-columns:1fr}}
+/* PRODUCT LINE */
+.product-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.product-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:16px;transition:transform .2s ease,box-shadow .2s ease}
+.product-card:hover{transform:translateY(-4px);box-shadow:0 30px 50px -35px rgba(15,58,38,.4)}
+.product-card .visual{aspect-ratio:5/3;border-radius:14px;background:linear-gradient(135deg,#eef3e6 0%,#d4e2c4 100%);position:relative;overflow:hidden;display:grid;place-items:center;border:1px solid var(--line)}
+.product-card .visual .battery{margin:0 auto;transform:scale(1)}
+.product-card .tag-row{display:flex;flex-wrap:wrap;gap:6px}
+.product-card .tag{font-family:var(--mono);font-size:11px;letter-spacing:.06em;background:var(--forest);color:#fff;padding:5px 10px;border-radius:999px}
+.product-card .tag.amber{background:var(--amber);color:var(--forest)}
+.product-card h3{font-family:var(--display);font-weight:800;font-size:24px;letter-spacing:-.03em;margin:0;line-height:1.05}
+.product-card p{margin:0;color:var(--ink-soft);font-size:14.5px}
+.product-card .fits h5{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-mute);margin:0 0 10px}
+.product-card .fits ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.product-card .fits li{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink)}
+.product-card .fits li::before{content:"✓";flex-shrink:0;color:var(--leaf-dark);font-weight:800;font-family:var(--display)}
+.product-card .highlight{background:var(--green-soft);border-left:3px solid var(--leaf-dark);border-radius:0 12px 12px 0;padding:14px 16px;font-size:14px;color:var(--forest);margin-top:auto}
+@media (max-width:900px){.product-grid{grid-template-columns:1fr}}
 
-/* ---------- FINAL CTA ---------- */
-.final{
-  background:var(--forest);color:#fff;border-radius:28px;
-  padding:80px 40px;text-align:center;position:relative;overflow:hidden;
-}
-.final::before{
-  content:"";position:absolute;inset:0;
-  background:
-    radial-gradient(700px 300px at 20% -20%, rgba(255,221,72,.14), transparent 60%),
-    radial-gradient(800px 300px at 90% 120%, rgba(63,185,104,.18), transparent 60%);
-}
+/* COMPARISON TABLE */
+.compare-wrap{overflow-x:auto;border-radius:20px;border:1px solid var(--line);background:#fff;box-shadow:0 20px 40px -30px rgba(15,58,38,.2)}
+.compare-table{width:100%;border-collapse:collapse;min-width:640px}
+.compare-table th,.compare-table td{padding:16px 18px;text-align:left;border-bottom:1px solid var(--line);font-size:14.5px;vertical-align:top}
+.compare-table thead th{background:var(--forest);color:rgba(255,255,255,.95);font-family:var(--mono);font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;border-bottom:none}
+.compare-table thead th:first-child{border-radius:20px 0 0 0}
+.compare-table thead th:last-child{border-radius:0 20px 0 0}
+.compare-table tbody tr:last-child td{border-bottom:none}
+.compare-table tbody tr:hover{background:var(--cream)}
+.compare-table td.prod-name{font-weight:700;color:var(--forest)}
+.compare-table td .cap-lg{color:var(--amber-dark);font-weight:700}
+.compare-note{margin-top:26px;color:var(--ink-soft);font-size:15.5px;max-width:760px;line-height:1.6}
+.compare-note strong{color:var(--forest)}
+
+/* COMPATIBILITY */
+.compat-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.compat-list{display:grid;gap:12px}
+.compat-list li{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;font-size:15px}
+.compat-list li::before{content:"✓";flex-shrink:0;width:24px;height:24px;border-radius:8px;background:var(--leaf);color:#fff;font-weight:800;font-family:var(--display);display:grid;place-items:center;font-size:13px}
+.compat-list{list-style:none;padding:0;margin:0}
+@media (max-width:900px){.compat-grid{grid-template-columns:1fr}}
+
+/* BENEFITS (Why VOXA) */
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.benefit{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:24px;color:#fff}
+.benefit .num{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--amber)}
+.benefit h4{font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:-.02em;margin:10px 0 8px;line-height:1.15}
+.benefit p{margin:0;color:rgba(255,255,255,.75);font-size:14.5px}
+@media (max-width:900px){.benefits{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.benefits{grid-template-columns:1fr}}
+
+/* TIPS */
+.tips-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.tips-list{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.tips-list li{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;font-size:15px}
+.tips-list li .n{flex-shrink:0;width:26px;height:26px;border-radius:50%;background:var(--forest);color:var(--amber);font-family:var(--mono);font-size:11px;font-weight:700;display:grid;place-items:center;margin-top:1px}
+@media (max-width:900px){.tips-grid{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq{display:grid;gap:12px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0;transition:border-color .2s ease}
+.faq details[open]{border-color:var(--leaf)}
+.faq summary{padding:22px 26px;cursor:pointer;list-style:none;font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-.02em;color:var(--forest);display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .plus{flex-shrink:0;width:28px;height:28px;border-radius:50%;background:var(--green-soft);color:var(--leaf-dark);display:grid;place-items:center;font-weight:800;font-size:16px;transition:transform .2s ease,background .2s ease}
+.faq details[open] summary .plus{background:var(--leaf-dark);color:#fff;transform:rotate(45deg)}
+.faq details p{padding:0 26px 22px;margin:0;color:var(--ink-soft);font-size:15px;line-height:1.6}
+
+/* FINAL CTA */
+.final{background:var(--forest);color:#fff;border-radius:28px;padding:80px 40px;text-align:center;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 300px at 20% -20%, rgba(255,221,72,.14), transparent 60%),radial-gradient(800px 300px at 90% 120%, rgba(63,185,104,.18), transparent 60%)}
 .final .k{position:relative;font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:rgba(255,255,255,.6);text-transform:uppercase}
-.final h2{
-  position:relative;
-  font-family:var(--display);font-weight:800;
-  font-size:clamp(40px,5.6vw,72px);line-height:.98;letter-spacing:-.04em;
-  margin:18px auto 0;max-width:820px;
-}
+.final h2{position:relative;font-family:var(--display);font-weight:800;font-size:clamp(34px,4.6vw,60px);line-height:1;letter-spacing:-.035em;margin:18px auto 12px;max-width:780px}
 .final h2 em{font-style:normal;color:var(--amber)}
-.final h2 .brand{color:#fff;border-bottom:3px solid var(--leaf);padding-bottom:2px}
-.final .cta{position:relative;margin-top:36px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.final p{position:relative;margin:0 auto;max-width:600px;color:rgba(255,255,255,.75);font-size:16px;line-height:1.55}
+.final .cta{position:relative;margin-top:32px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 
-/* ---------- FOOTER ---------- */
+/* SOLUTION CTA ROW */
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+
+/* FOOTER */
 footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
 .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
 .foot .brand{max-width:360px}
 .foot .brand p{margin:8px 0 0;color:rgba(255,255,255,.6);font-size:14px}
-.foot ul{list-style:none;margin:0;padding:0;display:flex;gap:22px;font-size:14px}
+.foot ul{list-style:none;margin:0;padding:0;display:flex;gap:22px;font-size:14px;flex-wrap:wrap}
 .foot ul a:hover{color:#fff}
 .copy{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.08);font-size:12.5px;color:rgba(255,255,255,.5);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
-/* ---------- mobile ---------- */
 @media (max-width:640px){
-  .hero{padding:56px 0 72px}
+  .hero{padding:56px 0 60px}
   section{padding:72px 0}
   .final{padding:56px 22px}
+  .compare-table th,.compare-table td{padding:12px 14px;font-size:13.5px}
 }
 </style>
 </head>
@@ -394,282 +218,452 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
   <div class="wrap nav-in">
     <a class="logo" href="#">
       <span class="logo-mark">V</span>
-      Voxa Greenlife
+      VOXA · Greenlife
     </a>
     <div class="nav-cta">
-      <a href="#katalog" class="btn btn-ghost">Katalog</a>
-      <a href="#penawaran" class="btn btn-primary">Minta Penawaran <span class="arrow">→</span></a>
+      <a href="#produk" class="btn btn-ghost">Lihat Produk</a>
+      <a href="#konsultasi" class="btn btn-primary">Konsultasi Baterai <span class="arrow">→</span></a>
     </div>
   </div>
 </header>
 
 <!-- HERO -->
 <section class="hero">
-  <div class="wrap">
-    <span class="eyebrow"><span class="dot"></span> B2B · Baterai Sepeda Listrik</span>
-    <h1 class="hero-title">
-      Baterai <em>awet</em>,<br />
-      siap kirim<br />
-      <span class="under">se-Indonesia</span>.
-    </h1>
-    <p class="hero-sub">
-      Voxa Greenlife suplai baterai <strong style="color:#fff;font-weight:700">LFP</strong>, <strong style="color:#fff;font-weight:700">NMC</strong>, dan <strong style="color:#fff;font-weight:700">SLA</strong>
-      berkualitas untuk toko sepeda listrik, bengkel servis, distributor, dan operator fleet.
-      Stok ready, garansi resmi, kirim cepat.
-    </p>
-    <div class="hero-ctas">
-      <a href="#penawaran" class="btn btn-primary btn-lg">Minta Penawaran <span class="arrow">→</span></a>
-      <a href="#katalog" class="btn btn-ghost-dark btn-lg">Download Katalog PDF</a>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span> Baterai Sepeda Listrik · Greenlife</span>
+      <h1 class="hero-title">
+        Baterai <em>Greenlife 12V</em> untuk Sepeda Listrik <span class="under">Harian Kamu</span>.
+      </h1>
+      <p class="hero-sub">
+        Tersedia pilihan baterai Greenlife 12V untuk sepeda listrik, mulai dari <strong style="color:#fff">12AH hingga 20AH</strong>,
+        dengan beberapa pilihan bobot dan kapasitas sesuai kebutuhan pemakaian harian.
+      </p>
+      <p class="hero-sub">
+        Cocok untuk pengguna yang ingin mengganti baterai lama, menambah performa pemakaian,
+        atau mencari baterai pengganti yang lebih sesuai dengan tipe sepeda listriknya.
+      </p>
+      <div class="hero-ctas">
+        <a href="#konsultasi" class="btn btn-primary btn-lg">Konsultasi Baterai Sekarang <span class="arrow">→</span></a>
+        <a href="#produk" class="btn btn-ghost-dark btn-lg">Lihat Pilihan Produk</a>
+      </div>
+      <div class="hero-tag">
+        4 varian tersedia: 3kg · 3,4kg · 3,7kg (12AH) &amp; 5,2kg (20AH)
+      </div>
     </div>
-    <div class="hero-tag">
-      <span class="line"></span>
-      Sudah jadi supplier bengkel &amp; reseller di 20+ kota se-Indonesia.
+    <div class="hero-visual" aria-hidden="true">
+      <div class="battery b-3"><div class="brand">Greenlife</div><div class="wt">3kg</div><div class="spec">12V · 12AH</div></div>
+      <div class="battery b-34"><div class="brand">Greenlife</div><div class="wt">3,4kg</div><div class="spec">12V · 12AH</div></div>
+      <div class="battery b-37"><div class="brand">Greenlife</div><div class="wt">3,7kg</div><div class="spec">12V · 12AH</div></div>
+      <div class="battery b-52"><div class="brand">Greenlife</div><div class="wt">5,2kg</div><div class="spec">12V · 20AH</div></div>
     </div>
   </div>
 </section>
 
-<!-- FLOW: 1 inquiry, 3 outputs -->
+<!-- PROBLEM -->
 <section class="sec-grid">
   <div class="wrap">
     <div class="section-head">
-      <span class="kicker" style="color:var(--leaf-dark)">Satu vendor, kebutuhan lengkap</span>
-      <h2 class="h2">Satu inquiry,<br />tiga cara kami<br /><em>respons cepat</em>.</h2>
-      <p class="lede">Nggak semua request itu sama. Ada yang butuh spek detail, ada yang butuh sample dulu, ada yang butuh harga tembak buat proposal. Voxa siapin semua dari satu channel.</p>
+      <span class="kicker" style="color:var(--danger)">Masalah yang sering dialami</span>
+      <h2 class="h2">Sepeda Listrik Terasa Cepat Habis? Bisa Jadi <em class="amber">Baterainya Mulai Drop</em>.</h2>
+      <p class="lede">Baterai adalah salah satu komponen paling penting di sepeda listrik. Kalau kondisinya mulai melemah, pemakaian harian jadi terasa kurang nyaman.</p>
     </div>
 
-    <div class="flow">
-      <div class="flow-in">
-        <div class="label">Inquiry masuk</div>
-        <div class="photo" aria-hidden="true"></div>
-        <div style="margin-top:12px;font-size:13px;color:var(--ink-mute)">Bengkel_Jakarta_60V_20Ah.pdf</div>
+    <div class="problem-grid">
+      <div>
+        <p style="color:var(--ink-soft);font-size:16px;line-height:1.65;margin:0 0 22px">
+          Baterai yang mulai drop nggak langsung mati total. Biasanya muncul lewat gejala kecil yang menumpuk pelan-pelan
+          — sampai sepeda benar-benar terasa loyo dan pemakaian harian mulai terganggu.
+        </p>
+        <div class="problem-close">
+          <strong>Kalau gejalanya sudah seperti ini,</strong> mengganti baterai bisa jadi solusi
+          agar sepeda listrik kembali nyaman dipakai.
+        </div>
       </div>
 
-      <div class="flow-out">
-        <div class="out-card">
-          <div class="mock mock-photo"></div>
-          <h4>Quotation resmi</h4>
-          <p>Buat proposal tender / PO gudang.</p>
-        </div>
-        <div class="out-card">
-          <div class="mock mock-poster"><div class="price">Katalog</div></div>
-          <h4>Katalog PDF</h4>
-          <p>Spesifikasi teknis + kompatibilitas.</p>
-        </div>
-        <div class="out-card">
-          <div class="mock mock-banner"><div class="cta">Kirim</div></div>
-          <h4>Sample fisik</h4>
-          <p>Dikirim untuk uji coba di gudangmu.</p>
-        </div>
+      <div class="problem-list">
+        <h4>Biasanya mulai terasa dari</h4>
+        <ul>
+          <li>Jarak tempuh makin pendek dari biasanya</li>
+          <li>Indikator baterai cepat turun</li>
+          <li>Tenaga melemah saat membawa beban</li>
+          <li>Sepeda terasa kurang responsif</li>
+          <li>Baterai cepat penuh saat dicas, tapi cepat habis saat dipakai</li>
+          <li>Baterai lama sudah dipakai terlalu lama</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 3 MODE UTAMA (Chemistry) -->
+<!-- SOLUTION -->
 <section class="sec-white">
   <div class="wrap">
     <div class="section-head">
-      <span class="kicker">3 tipe baterai</span>
-      <h2 class="h2">Pilih sesuai <em>kebutuhan armada</em>.</h2>
-      <p class="lede">Beda pemakaian, beda kimia baterai. Voxa Greenlife siapkan tiga tipe standar biar kamu nggak perlu campur supplier — semua di bawah satu garansi.</p>
+      <span class="kicker" style="color:var(--leaf-dark)">Solusi penggantian</span>
+      <h2 class="h2">Greenlife 12V untuk Kebutuhan <em>Penggantian Baterai</em> Sepeda Listrik.</h2>
     </div>
 
-    <div class="modes">
-      <div class="mode mode-1">
-        <span class="num">0 1</span>
-        <div class="preview"></div>
-        <h3>LiFePO4 (LFP)</h3>
-        <p>Prioritas safety &amp; umur pakai panjang. Cocok buat rental, fleet, dan pemakaian intensif harian. Tahan panas &amp; siklus tinggi.</p>
-        <div class="chips">
-          <span class="chip">2000+ cycle</span>
-          <span class="chip">thermal-stable</span>
-          <span class="chip">safety-first</span>
-        </div>
-      </div>
+    <div style="max-width:820px;color:var(--ink-soft);font-size:16.5px;line-height:1.7">
+      <p style="margin:0 0 18px">
+        Greenlife menyediakan pilihan baterai 12V dengan <strong style="color:var(--forest)">kapasitas dan bobot yang berbeda</strong>,
+        sehingga pengguna bisa menyesuaikan pilihan baterai berdasarkan tipe sepeda listrik, kebutuhan jarak tempuh, dan pemakaian harian.
+      </p>
+      <p style="margin:0">
+        Setiap sepeda listrik biasanya menggunakan beberapa unit baterai 12V yang dirangkai sesuai sistem voltase sepeda —
+        misalnya <strong style="color:var(--forest)">48V menggunakan 4 baterai 12V</strong>. Karena itu, pemilihan baterai tidak boleh
+        asal cocok bentuknya saja. Ukuran, kapasitas, dan sistem kelistrikan sepeda semuanya perlu dicek supaya baterai
+        baru benar-benar pas dan aman.
+      </p>
+    </div>
 
-      <div class="mode mode-2">
-        <span class="num">0 2</span>
-        <div class="preview"></div>
-        <h3>Lithium NMC</h3>
-        <p>Kapasitas tinggi, ringan, jarak tempuh maksimal. Cocok buat kendaraan personal premium &amp; segmen delivery yang butuh jangkauan.</p>
-        <div class="chips">
-          <span class="chip">high-density</span>
-          <span class="chip">ringan</span>
-          <span class="chip">long-range</span>
-        </div>
-      </div>
-
-      <div class="mode mode-3">
-        <span class="num">0 3</span>
-        <div class="preview"></div>
-        <h3>SLA / VRLA</h3>
-        <p>Budget-friendly, plug-and-play, stok selalu ready. Cocok buat segmen pemula, unit backup bengkel, atau replacement cepat.</p>
-        <div class="chips">
-          <span class="chip">budget</span>
-          <span class="chip">ready stock</span>
-          <span class="chip">low-maintenance</span>
-        </div>
-      </div>
+    <div class="cta-row">
+      <a href="#konsultasi" class="btn btn-primary btn-lg">Cek Kebutuhan Baterai Saya <span class="arrow">→</span></a>
+      <a href="#produk" class="btn btn-ghost btn-lg">Lihat Pilihan Produk</a>
     </div>
   </div>
 </section>
 
-<!-- SHOWCASE -->
-<section class="sec-cream" id="katalog">
+<!-- PRODUCT LINE -->
+<section class="sec-cream" id="produk">
   <div class="wrap">
     <div class="section-head">
-      <span class="kicker">Katalog utama</span>
-      <h2 class="h2">18 varian populer, <em>satu supplier</em>.</h2>
-      <p class="lede">Voltage &amp; kapasitas paling banyak dipesan bengkel &amp; reseller. Kalau kebutuhan kamu di luar list ini, tinggal request — kami bantu spec-in-project.</p>
+      <span class="kicker">Pilihan produk</span>
+      <h2 class="h2">Pilihan Baterai <em>Greenlife</em> yang Tersedia.</h2>
+      <p class="lede">Empat varian, semua 12V — beda di bobot dan kapasitas. Pilih yang paling pas dengan sepeda listrikmu.</p>
     </div>
 
-    <!-- Row 1: LFP -->
-    <div class="showcase-block">
-      <div class="showcase-head">
-        <div>
-          <div class="k">01 · Safety pertama, umur pakai panjang</div>
-          <h3>LiFePO4 (LFP)</h3>
-        </div>
-        <p>Rekomendasi utama buat fleet, rental, dan unit yang dipakai harian tanpa jeda.</p>
-      </div>
-      <div class="grid-6">
-        <div class="tile photo"><span class="spec">48V · 20Ah</span><div class="pack lfp"></div><div class="name">LFP-4820</div></div>
-        <div class="tile photo"><span class="spec">48V · 30Ah</span><div class="pack lfp"></div><div class="name">LFP-4830</div></div>
-        <div class="tile photo"><span class="spec">60V · 20Ah</span><div class="pack lfp"></div><div class="name">LFP-6020</div></div>
-        <div class="tile photo"><span class="spec">60V · 32Ah</span><div class="pack lfp"></div><div class="name">LFP-6032</div></div>
-        <div class="tile photo"><span class="spec">72V · 25Ah</span><div class="pack lfp"></div><div class="name">LFP-7225</div></div>
-        <div class="tile photo"><span class="spec">72V · 40Ah</span><div class="pack lfp"></div><div class="name">LFP-7240</div></div>
-      </div>
-    </div>
+    <div class="product-grid">
 
-    <!-- Row 2: NMC -->
-    <div class="showcase-block">
-      <div class="showcase-head">
-        <div>
-          <div class="k">02 · Kapasitas besar, jarak tempuh maksimal</div>
-          <h3>Lithium NMC</h3>
+      <!-- Produk 1 -->
+      <div class="product-card">
+        <div class="visual"><div class="battery b-3"><div class="brand">Greenlife</div><div class="wt">3kg</div><div class="spec">12V · 12AH</div></div></div>
+        <div class="tag-row">
+          <span class="tag">12V</span>
+          <span class="tag amber">12AH</span>
+          <span class="tag">3kg</span>
         </div>
-        <p>Cocok buat kendaraan personal premium &amp; segmen delivery yang butuh jangkauan jauh.</p>
+        <h3>Greenlife 3kg 12V 12AH</h3>
+        <p>Pilihan baterai 12V 12AH dengan bobot lebih ringan, cocok untuk kebutuhan penggantian baterai sepeda listrik dengan ruang baterai yang sesuai.</p>
+        <div class="fits">
+          <h5>Cocok untuk</h5>
+          <ul>
+            <li>Pengguna yang mencari baterai 12AH</li>
+            <li>Pemakaian harian jarak dekat</li>
+            <li>Sepeda listrik dengan kebutuhan baterai standar</li>
+            <li>Pengguna yang ingin bobot baterai lebih ringan</li>
+          </ul>
+        </div>
+        <div class="highlight">
+          Ringan, praktis, dan cocok untuk kebutuhan pemakaian harian ringan hingga sedang.
+        </div>
       </div>
-      <div class="grid-6">
-        <div class="tile poster"><span class="spec">48V · 20Ah</span><div class="pack nmc"></div><div class="name">NMC-4820</div></div>
-        <div class="tile poster"><span class="spec">48V · 30Ah</span><div class="pack nmc"></div><div class="name">NMC-4830</div></div>
-        <div class="tile poster"><span class="spec">60V · 20Ah</span><div class="pack nmc"></div><div class="name">NMC-6020</div></div>
-        <div class="tile poster"><span class="spec">60V · 32Ah</span><div class="pack nmc"></div><div class="name">NMC-6032</div></div>
-        <div class="tile poster"><span class="spec">72V · 25Ah</span><div class="pack nmc"></div><div class="name">NMC-7225</div></div>
-        <div class="tile poster"><span class="spec">72V · 40Ah</span><div class="pack nmc"></div><div class="name">NMC-7240</div></div>
-      </div>
-    </div>
 
-    <!-- Row 3: SLA -->
-    <div class="showcase-block">
-      <div class="showcase-head">
-        <div>
-          <div class="k">03 · Budget &amp; stok siap</div>
-          <h3>SLA / VRLA</h3>
+      <!-- Produk 2 -->
+      <div class="product-card">
+        <div class="visual"><div class="battery b-34"><div class="brand">Greenlife</div><div class="wt">3,4kg</div><div class="spec">12V · 12AH</div></div></div>
+        <div class="tag-row">
+          <span class="tag">12V</span>
+          <span class="tag amber">12AH</span>
+          <span class="tag">3,4kg</span>
         </div>
-        <p>Plug-and-play buat pemula &amp; unit backup bengkel. Ready stock terbesar.</p>
+        <h3>Greenlife 3,4kg 12V 12AH</h3>
+        <p>Baterai 12V 12AH dengan bobot lebih berat dibanding varian 3kg. Cocok untuk pengguna yang ingin pilihan 12AH dengan konstruksi yang terasa lebih solid.</p>
+        <div class="fits">
+          <h5>Cocok untuk</h5>
+          <ul>
+            <li>Pemakaian harian keluarga</li>
+            <li>Aktivitas dekat rumah</li>
+            <li>Pengguna sepeda listrik yang membutuhkan baterai 12AH</li>
+            <li>Penggantian baterai lama dengan spesifikasi sejenis</li>
+          </ul>
+        </div>
+        <div class="highlight">
+          Pilihan 12AH yang seimbang untuk kebutuhan harian dan penggantian baterai sepeda listrik.
+        </div>
       </div>
-      <div class="grid-6">
-        <div class="tile banner"><span class="spec">48V · 20Ah</span><div class="pack sla"></div><div class="name">SLA-4820</div></div>
-        <div class="tile banner"><span class="spec">48V · 24Ah</span><div class="pack sla"></div><div class="name">SLA-4824</div></div>
-        <div class="tile banner"><span class="spec">60V · 20Ah</span><div class="pack sla"></div><div class="name">SLA-6020</div></div>
-        <div class="tile banner"><span class="spec">60V · 32Ah</span><div class="pack sla"></div><div class="name">SLA-6032</div></div>
-        <div class="tile banner"><span class="spec">72V · 20Ah</span><div class="pack sla"></div><div class="name">SLA-7220</div></div>
-        <div class="tile banner"><span class="spec">72V · 32Ah</span><div class="pack sla"></div><div class="name">SLA-7232</div></div>
+
+      <!-- Produk 3 -->
+      <div class="product-card">
+        <div class="visual"><div class="battery b-37"><div class="brand">Greenlife</div><div class="wt">3,7kg</div><div class="spec">12V · 12AH</div></div></div>
+        <div class="tag-row">
+          <span class="tag">12V</span>
+          <span class="tag amber">12AH</span>
+          <span class="tag">3,7kg</span>
+        </div>
+        <h3>Greenlife 3,7kg 12V 12AH</h3>
+        <p>Baterai 12V 12AH dengan bobot lebih tinggi di kelas 12AH. Diposisikan sebagai opsi 12AH yang lebih premium dan solid untuk pengguna yang mencari konstruksi lebih mantap.</p>
+        <div class="fits">
+          <h5>Cocok untuk</h5>
+          <ul>
+            <li>Pengguna yang tetap membutuhkan kapasitas 12AH</li>
+            <li>Sepeda listrik dengan ruang baterai yang sesuai</li>
+            <li>Pengguna yang ingin pilihan 12AH dengan bobot lebih besar</li>
+            <li>Penggantian baterai lama dengan spesifikasi sejenis</li>
+          </ul>
+        </div>
+        <div class="highlight">
+          Varian 12AH dengan bobot lebih besar untuk kebutuhan penggantian baterai yang lebih mantap.
+        </div>
       </div>
+
+      <!-- Produk 4 -->
+      <div class="product-card">
+        <div class="visual"><div class="battery b-52"><div class="brand">Greenlife</div><div class="wt">5,2kg</div><div class="spec">12V · 20AH</div></div></div>
+        <div class="tag-row">
+          <span class="tag">12V</span>
+          <span class="tag amber">20AH</span>
+          <span class="tag">5,2kg</span>
+        </div>
+        <h3>Greenlife 5,2kg 12V 20AH</h3>
+        <p>Baterai 12V 20AH dengan kapasitas lebih besar dibanding varian 12AH. Cocok untuk pengguna yang membutuhkan daya tahan pemakaian lebih panjang — selama kompatibel dengan sepeda listriknya.</p>
+        <div class="fits">
+          <h5>Cocok untuk</h5>
+          <ul>
+            <li>Pengguna yang ingin kapasitas lebih besar</li>
+            <li>Sepeda listrik yang mendukung baterai 20AH</li>
+            <li>Pemakaian harian lebih intens</li>
+            <li>Pengguna yang membutuhkan jarak tempuh lebih panjang</li>
+            <li>Kebutuhan membawa beban lebih sering</li>
+          </ul>
+        </div>
+        <div class="highlight">
+          Kapasitas lebih besar untuk pengguna yang butuh tenaga dan durasi pemakaian lebih panjang.
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
 
-<!-- USE-CASES -->
+<!-- COMPARISON -->
+<section class="sec-white">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Perbandingan</span>
+      <h2 class="h2">Bedanya Greenlife 12AH dan <em>20AH</em> Apa?</h2>
+      <p class="lede">Ringkasan singkat dari empat varian di atas. Bandingkan kapasitas, bobot, dan cocoknya untuk apa.</p>
+    </div>
+
+    <div class="compare-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Produk</th>
+            <th>Voltase</th>
+            <th>Kapasitas</th>
+            <th>Bobot</th>
+            <th>Cocok Untuk</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="prod-name">Greenlife 3kg</td>
+            <td>12V</td>
+            <td>12AH</td>
+            <td>3kg</td>
+            <td>Pemakaian ringan dan harian dekat</td>
+          </tr>
+          <tr>
+            <td class="prod-name">Greenlife 3,4kg</td>
+            <td>12V</td>
+            <td>12AH</td>
+            <td>3,4kg</td>
+            <td>Pemakaian harian standar</td>
+          </tr>
+          <tr>
+            <td class="prod-name">Greenlife 3,7kg</td>
+            <td>12V</td>
+            <td>12AH</td>
+            <td>3,7kg</td>
+            <td>Opsi 12AH dengan bobot lebih besar</td>
+          </tr>
+          <tr>
+            <td class="prod-name">Greenlife 5,2kg</td>
+            <td>12V</td>
+            <td><span class="cap-lg">20AH</span></td>
+            <td>5,2kg</td>
+            <td>Pemakaian lebih intens dan kapasitas lebih besar</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="compare-note">
+      Secara sederhana, <strong>AH atau ampere-hour</strong> menunjukkan kapasitas baterai. Semakin besar kapasitasnya,
+      semakin besar potensi daya simpan. Tapi baterai yang lebih besar tidak otomatis cocok untuk semua sepeda listrik —
+      ukuran fisik, ruang baterai, jumlah baterai, voltase sistem, kabel, dan charger tetap perlu diperiksa dulu.
+    </p>
+
+    <div class="cta-row">
+      <a href="#konsultasi" class="btn btn-primary btn-lg">Bantu Saya Pilih Baterai yang Cocok <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- COMPATIBILITY -->
+<section class="sec-cream" id="kompatibilitas">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker" style="color:var(--danger)">Cek dulu sebelum beli</span>
+      <h2 class="h2">Jangan Asal Beli. Pastikan Baterai <em>Cocok</em> dengan Sepeda Listrik Kamu.</h2>
+      <p class="lede">Sepeda listrik biasanya menggunakan rangkaian beberapa baterai 12V. Misalnya, sepeda listrik 48V umumnya memakai <strong style="color:var(--forest)">4 baterai 12V</strong>. Salah pilih = risiko overheat, charger nggak match, atau baterai nggak muat di ruangnya.</p>
+    </div>
+
+    <div class="compat-grid">
+      <div>
+        <div style="background:var(--forest);color:#fff;border-radius:20px;padding:26px;position:relative;overflow:hidden">
+          <div style="position:absolute;inset:0;background:radial-gradient(500px 200px at 100% 0%, rgba(242,185,28,.14), transparent 60%);pointer-events:none"></div>
+          <div style="position:relative">
+            <div style="font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:rgba(255,255,255,.6);text-transform:uppercase;margin-bottom:10px">Contoh sistem</div>
+            <div style="font-family:var(--display);font-weight:800;font-size:32px;letter-spacing:-.03em;line-height:1;margin-bottom:14px">Sepeda 48V<br/>= <span style="color:var(--amber)">4 × baterai 12V</span></div>
+            <div style="color:rgba(255,255,255,.72);font-size:14.5px;line-height:1.55">
+              Semua baterai dalam satu rangkaian harus <strong style="color:#fff">seragam</strong> — sama voltase, sama kapasitas,
+              sama tipe. Kalau campur, salah satu baterai bakal ketarik lebih berat dan cepat rusak.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div style="font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:14px">Yang perlu dicek</div>
+        <ul class="compat-list">
+          <li>Voltase sistem sepeda listrik</li>
+          <li>Kapasitas baterai lama</li>
+          <li>Jumlah baterai yang digunakan</li>
+          <li>Ukuran fisik baterai</li>
+          <li>Tipe soket dan kabel</li>
+          <li>Charger yang digunakan</li>
+          <li>Ruang baterai di dek atau bodi sepeda</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="#konsultasi" class="btn btn-wa btn-lg">Cek Kompatibilitas via WhatsApp <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY VOXA -->
 <section class="sec-forest">
   <div class="wrap">
     <div class="section-head">
-      <span class="kicker">Biasanya dipakai buat</span>
-      <h2 class="h2">Baterai yang <em>tiap minggu keluar</em> dari gudang kami.</h2>
-      <p class="lede">Ini bukan katalog demo. Ini varian yang benar-benar sering dipesan tiap ada armada baru, ganti baterai lama, atau stok jelang high season.</p>
+      <span class="kicker">Kenapa VOXA</span>
+      <h2 class="h2">Kenapa Beli Baterai Greenlife <em>lewat VOXA</em>?</h2>
+      <p class="lede">Bukan cuma jual — kami bantu kamu pastikan baterainya cocok, aman, dan awet dipakai harian.</p>
     </div>
-    <div class="usecases">
-      <span class="usecase">Ganti baterai bengkel</span>
-      <span class="usecase accent">Rental sepeda listrik</span>
-      <span class="usecase">Fleet delivery driver</span>
-      <span class="usecase">Stok toko sepeda listrik</span>
-      <span class="usecase accent-leaf">Trial produk baru</span>
-      <span class="usecase">Distributor regional</span>
-      <span class="usecase">Backup unit servis</span>
-      <span class="usecase">Bundling promo bengkel</span>
-    </div>
-  </div>
-</section>
 
-<!-- WHY -->
-<section class="sec-cream">
-  <div class="wrap why">
-    <div>
-      <span class="kicker">Kenapa Voxa</span>
-      <h2 class="h2">Bukan cuma jual baterai — <em>kami jaga uptime</em> armada kamu.</h2>
-      <p class="lede">Karena rugi terbesar seller sepeda listrik bukan harga beli baterai — tapi armada yang mogok karena baterai gagal.</p>
-    </div>
-    <div class="why-list">
-      <div class="why-item">
-        <div class="ic">🛡</div>
-        <p><strong>Garansi resmi hingga 12 bulan.</strong> BMS (Battery Management System) diuji per unit sebelum dikirim, klaim garansi cepat tanpa mutar-mutar.</p>
+    <div class="benefits">
+      <div class="benefit">
+        <span class="num">01</span>
+        <h4>Bisa Konsultasi Sebelum Beli</h4>
+        <p>Kamu bisa bertanya dulu agar tidak salah pilih tipe baterai — terutama kalau ragu soal kompatibilitas.</p>
       </div>
-      <div class="why-item">
-        <div class="ic">✓</div>
-        <p><strong>Sertifikasi SNI &amp; tested lab.</strong> Setiap batch cell dan pack lolos QC internal + verifikasi standar keamanan sebelum masuk katalog.</p>
+      <div class="benefit">
+        <span class="num">02</span>
+        <h4>Produk Sesuai Kebutuhan Sepeda Listrik</h4>
+        <p>Tersedia beberapa pilihan bobot dan kapasitas — 12AH untuk kebutuhan standar, 20AH untuk yang lebih intens.</p>
       </div>
-      <div class="why-item">
-        <div class="ic">🚚</div>
-        <p><strong>Ready stock, kirim se-Indonesia.</strong> Packing safety-grade, tracking transparan, ekspedisi partner untuk barang lithium.</p>
+      <div class="benefit">
+        <span class="num">03</span>
+        <h4>Cocok untuk Penggantian Baterai Lama</h4>
+        <p>Greenlife bisa jadi pilihan tepat untuk mengganti baterai sepeda listrik yang mulai drop atau melemah.</p>
+      </div>
+      <div class="benefit">
+        <span class="num">04</span>
+        <h4>Dukungan After-Sales</h4>
+        <p>Kalau ada kendala setelah pemakaian, ada tim VOXA yang bisa dihubungi — bukan sekadar beli lalu ditinggal.</p>
+      </div>
+      <div class="benefit">
+        <span class="num">05</span>
+        <h4>Bisa Dikirim</h4>
+        <p>Tersedia pengiriman ke berbagai area sesuai ketentuan ekspedisi barang baterai/lithium.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- STEPS -->
-<section class="sec-white" id="penawaran">
+<!-- USAGE EDUCATION -->
+<section class="sec-cream" id="perawatan">
   <div class="wrap">
     <div class="section-head">
-      <span class="kicker">Mulainya gampang</span>
-      <h2 class="h2">Dari kontak pertama sampai baterai <em>masuk gudang</em>.</h2>
+      <span class="kicker">Tips perawatan</span>
+      <h2 class="h2">Cara Pakai yang Benar Bikin Baterai <em>Lebih Awet</em>.</h2>
+      <p class="lede">Agar baterai lebih awet, cara pemakaian dan charging juga perlu diperhatikan. Ini beberapa hal sederhana yang bisa langsung kamu terapkan.</p>
     </div>
-    <div class="steps">
-      <div class="step">
-        <span class="num">0 1</span>
-        <h3>Kirim spek kebutuhan</h3>
-        <p>Tipe kendaraan, voltage &amp; kapasitas, quantity, jadwal kirim. Via WhatsApp, email, atau form penawaran.</p>
-        <div class="dashed"></div>
-      </div>
-      <div class="step">
-        <span class="num">0 2</span>
-        <h3>Konsultasi teknis + quotation</h3>
-        <p>Kami balik rekomendasi teknis + harga bulk dalam 1×24 jam kerja. Termasuk saran kompatibilitas kalau kamu ragu.</p>
-        <div class="dashed"></div>
-      </div>
-      <div class="step">
-        <span class="num">0 3</span>
-        <h3>PO, packing, kirim</h3>
-        <p>Konfirmasi order, packing safety-grade, kirim ke gudang kamu dengan tracking real-time.</p>
-        <div class="dashed"></div>
-      </div>
+
+    <div class="tips-grid">
+      <ul class="tips-list">
+        <li><span class="n">01</span><span>Jangan langsung cas setelah sepeda baru dipakai.</span></li>
+        <li><span class="n">02</span><span>Beri jeda sekitar 10–20 menit sebelum charging.</span></li>
+        <li><span class="n">03</span><span>Gunakan charger yang sesuai dengan spesifikasi baterai.</span></li>
+      </ul>
+      <ul class="tips-list">
+        <li><span class="n">04</span><span>Jangan terlalu sering membiarkan baterai kosong total.</span></li>
+        <li><span class="n">05</span><span>Hindari menyimpan baterai dalam kondisi kosong terlalu lama.</span></li>
+        <li><span class="n">06</span><span>Cek kondisi kabel dan soket secara berkala.</span></li>
+      </ul>
+    </div>
+
+    <div class="cta-row">
+      <a href="#konsultasi" class="btn btn-ghost btn-lg">Tanya Cara Perawatan Baterai <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec-white" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Pertanyaan yang sering ditanya</span>
+      <h2 class="h2">FAQ — Sebelum <em>Kamu Ganti Baterai</em>.</h2>
+    </div>
+
+    <div class="faq">
+      <details>
+        <summary>Apakah Greenlife 12V bisa dipakai untuk semua sepeda listrik? <span class="plus">+</span></summary>
+        <p>Belum tentu. Harus dicek dulu voltase sistem sepeda, jumlah baterai yang digunakan, ukuran fisik, tipe soket, dan kapasitas baterai lama. Kalau ragu, konsultasi dulu sebelum beli.</p>
+      </details>
+
+      <details>
+        <summary>Sepeda listrik 48V butuh berapa baterai? <span class="plus">+</span></summary>
+        <p>Umumnya sepeda listrik 48V menggunakan 4 baterai 12V yang dirangkai. Tapi tetap perlu dicek berdasarkan tipe dan brand sepedanya — beberapa model punya konfigurasi berbeda.</p>
+      </details>
+
+      <details>
+        <summary>Apa bedanya 12AH dan 20AH? <span class="plus">+</span></summary>
+        <p>20AH memiliki kapasitas lebih besar dibanding 12AH — artinya potensi daya simpan yang lebih besar dan pemakaian lebih panjang. Namun, ukuran fisik dan kompatibilitas dengan sistem sepeda tetap harus diperiksa dulu.</p>
+      </details>
+
+      <details>
+        <summary>Kalau baterai lama saya 12AH, boleh ganti ke 20AH? <span class="plus">+</span></summary>
+        <p>Bisa — hanya jika ruang baterai, charger, sistem kelistrikan, dan spesifikasi sepeda mendukung. Jangan dipaksakan kalau salah satunya nggak cocok, karena bisa berdampak ke sistem sepedamu.</p>
+      </details>
+
+      <details>
+        <summary>Apakah bisa beli satuan? <span class="plus">+</span></summary>
+        <p>Untuk pembelian satuan, silakan konsultasikan dulu via WhatsApp — kami bantu sesuaikan dengan kebutuhan rangkaian baterai sepeda listrikmu.</p>
+      </details>
+
+      <details>
+        <summary>Apakah ada garansi? <span class="plus">+</span></summary>
+        <p>Ada garansi sesuai ketentuan pembelian produk. Detailnya bisa ditanyakan saat konsultasi sebelum order.</p>
+      </details>
     </div>
   </div>
 </section>
 
 <!-- FINAL CTA -->
-<section class="sec-cream">
+<section class="sec-cream" id="konsultasi">
   <div class="wrap">
     <div class="final">
-      <span class="k">siap mulai distribusi?</span>
-      <h2>
-        Baterai bagus bikin armada <em>jalan terus</em>,<br />
-        <span class="brand">Voxa Greenlife</span> bikin bisnis <em>naik terus</em>.
-      </h2>
+      <span class="k">Siap ganti baterai?</span>
+      <h2>Baterai Lemah Jangan Dibiarkan <em>Terlalu Lama</em>.</h2>
+      <p>Cek kebutuhan baterai sepeda listrik kamu sekarang. Tim VOXA bisa bantu arahkan pilihan Greenlife yang sesuai, mulai dari <strong style="color:#fff">12AH hingga 20AH</strong>.</p>
       <div class="cta">
-        <a href="#penawaran" class="btn btn-primary btn-lg">Minta Penawaran <span class="arrow">→</span></a>
-        <a href="#katalog" class="btn btn-ghost-dark btn-lg">Konsultasi Gratis</a>
+        <a href="https://wa.me/6281234567890?text=Halo%20VOXA%2C%20saya%20mau%20konsultasi%20baterai%20Greenlife%20untuk%20sepeda%20listrik%20saya." class="btn btn-wa btn-lg" target="_blank" rel="noopener">Konsultasi Sekarang via WhatsApp <span class="arrow">→</span></a>
+        <a href="#produk" class="btn btn-ghost-dark btn-lg">Lihat Produk Greenlife</a>
       </div>
     </div>
   </div>
@@ -681,18 +675,20 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
     <div class="brand">
       <div class="logo" style="color:#fff">
         <span class="logo-mark">V</span>
-        Voxa Greenlife
+        VOXA · Greenlife
       </div>
-      <p>Distributor baterai sepeda listrik B2B untuk retail, bengkel, dan fleet se-Indonesia.</p>
+      <p>Baterai Greenlife 12V untuk pengguna sepeda listrik — konsultasi, penggantian baterai, cek kompatibilitas.</p>
     </div>
     <ul>
-      <li><a href="#">Katalog</a></li>
-      <li><a href="#">Ketentuan</a></li>
-      <li><a href="#">Privasi</a></li>
+      <li><a href="#produk">Produk</a></li>
+      <li><a href="#kompatibilitas">Kompatibilitas</a></li>
+      <li><a href="#perawatan">Perawatan</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#konsultasi">Konsultasi</a></li>
     </ul>
   </div>
   <div class="wrap copy">
-    <span>© Voxa Greenlife. Landing template.</span>
+    <span>© VOXA · Greenlife. Landing page B2C.</span>
     <span>Made with ♥ · SYNTEGRA build</span>
   </div>
 </footer>
