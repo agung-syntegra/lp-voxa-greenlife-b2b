@@ -7,8 +7,13 @@ Landing page bergaya PosterPop — single-page HTML statis, disajikan lewat Expr
 ```bash
 npm install
 npm start
-# buka http://localhost:3000
+# buka http://localhost:5757
 ```
+
+Port default `5757` sengaja dipilih supaya tidak bentrok dengan project lain di `C:\SYNTEGRA`
+(3000 = website-syntegra / lp-syntia / mom-landing, 3001 = syntegra-pos).
+Override kapan saja dengan `PORT=6000 npm start`. Di Railway, `$PORT` di-inject otomatis
+dan mengabaikan default ini.
 
 ## Deploy ke Railway
 
