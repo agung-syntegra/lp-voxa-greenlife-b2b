@@ -76,18 +76,14 @@ h1.hero-title{font-family:var(--display);font-weight:800;font-size:clamp(38px,5.
 .hero-ctas{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
 .hero-tag{margin-top:30px;color:rgba(255,255,255,.62);font-size:13px}
 .hero-visual{position:relative;display:flex;align-items:flex-end;justify-content:center;gap:14px;padding:12px}
-.battery{position:relative;background:linear-gradient(180deg,#1a4a30 0%,#0a2818 100%);border-radius:14px;box-shadow:inset 0 -14px 0 rgba(0,0,0,.28),inset 0 2px 0 rgba(255,255,255,.08),0 24px 40px -20px rgba(0,0,0,.4)}
-.battery::before{content:"";position:absolute;left:32%;right:32%;top:-8%;height:9%;background:#c9a45b;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
-.battery .brand{position:absolute;top:16%;left:12%;right:12%;background:var(--amber);color:var(--forest);font-family:var(--display);font-weight:800;font-size:10px;text-align:center;padding:3px 6px;border-radius:999px;letter-spacing:-.01em}
-.battery .spec{position:absolute;bottom:14%;left:10%;right:10%;color:#fff;font-family:var(--mono);font-size:9px;font-weight:600;text-align:center;letter-spacing:.1em;line-height:1.4}
-.battery .wt{position:absolute;top:36%;left:10%;right:10%;color:rgba(255,255,255,.85);font-family:var(--display);font-weight:800;font-size:15px;text-align:center;letter-spacing:-.02em;line-height:1.1}
-.b-3   {width:78px;height:104px}
-.b-34  {width:82px;height:112px}
-.b-37  {width:86px;height:120px}
-.b-52  {width:100px;height:150px;background:linear-gradient(180deg,#12432b 0%,#051a10 100%)}
-.b-52::before{background:var(--amber)}
+.hero-battery{max-width:100%;height:auto;filter:drop-shadow(0 20px 30px rgba(0,0,0,.35));transition:transform .3s ease}
+.hero-battery:hover{transform:translateY(-6px)}
+.hero-battery.hb-3  {width:110px}
+.hero-battery.hb-34 {width:118px}
+.hero-battery.hb-37 {width:126px}
+.hero-battery.hb-52 {width:150px}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-visual{padding-top:20px}}
-@media (max-width:520px){.b-3,.b-34,.b-37{width:64px;height:88px}.b-52{width:82px;height:126px}}
+@media (max-width:520px){.hero-battery.hb-3,.hero-battery.hb-34,.hero-battery.hb-37{width:78px}.hero-battery.hb-52{width:100px}}
 
 /* SECTION BASE */
 section{padding:96px 0}
@@ -120,8 +116,18 @@ section{padding:96px 0}
 .product-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
 .product-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:16px;transition:transform .2s ease,box-shadow .2s ease}
 .product-card:hover{transform:translateY(-4px);box-shadow:0 30px 50px -35px rgba(15,58,38,.4)}
-.product-card .visual{aspect-ratio:5/3;border-radius:14px;background:linear-gradient(135deg,#eef3e6 0%,#d4e2c4 100%);position:relative;overflow:hidden;display:grid;place-items:center;border:1px solid var(--line)}
-.product-card .visual .battery{margin:0 auto;transform:scale(1)}
+.product-card .visual{aspect-ratio:5/3;border-radius:14px;background:linear-gradient(135deg,#eef3e6 0%,#d4e2c4 100%);position:relative;overflow:hidden;display:grid;place-items:center;border:1px solid var(--line);padding:14px}
+.product-card .visual img{max-height:100%;max-width:75%;width:auto;height:auto;filter:drop-shadow(0 12px 20px rgba(0,0,0,.28));transition:transform .3s ease}
+.product-card:hover .visual img{transform:translateY(-3px) rotate(-2deg)}
+.placeholder-note{position:absolute;top:8px;right:8px;font-family:var(--mono);font-size:9px;font-weight:600;letter-spacing:.1em;background:rgba(15,58,38,.85);color:var(--amber);padding:3px 7px;border-radius:999px;text-transform:uppercase;pointer-events:none}
+
+/* DIAGRAM CONTAINERS */
+.diagram{margin-top:36px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:14px;box-shadow:0 20px 40px -30px rgba(15,58,38,.25);position:relative}
+.diagram img{width:100%;height:auto;display:block;border-radius:14px}
+.diagram-forest{background:transparent;border:none;padding:0;box-shadow:none}
+.diagram-forest img{border-radius:20px}
+.problem-illust{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px}
+.problem-illust img{width:100%;height:auto;border-radius:12px;display:block}
 .product-card .tag-row{display:flex;flex-wrap:wrap;gap:6px}
 .product-card .tag{font-family:var(--mono);font-size:11px;letter-spacing:.06em;background:var(--forest);color:#fff;padding:5px 10px;border-radius:999px}
 .product-card .tag.amber{background:var(--amber);color:var(--forest)}
@@ -251,11 +257,12 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
         4 varian tersedia: 3kg · 3,4kg · 3,7kg (12AH) &amp; 5,2kg (20AH)
       </div>
     </div>
+    <!-- REPLACE: idealnya foto komposisi 4 produk Greenlife di studio (background transparan/gelap) -->
     <div class="hero-visual" aria-hidden="true">
-      <div class="battery b-3"><div class="brand">Greenlife</div><div class="wt">3kg</div><div class="spec">12V · 12AH</div></div>
-      <div class="battery b-34"><div class="brand">Greenlife</div><div class="wt">3,4kg</div><div class="spec">12V · 12AH</div></div>
-      <div class="battery b-37"><div class="brand">Greenlife</div><div class="wt">3,7kg</div><div class="spec">12V · 12AH</div></div>
-      <div class="battery b-52"><div class="brand">Greenlife</div><div class="wt">5,2kg</div><div class="spec">12V · 20AH</div></div>
+      <img src="img/battery-3kg.svg"  alt="Greenlife 3kg 12V 12AH"   class="hero-battery hb-3" />
+      <img src="img/battery-34kg.svg" alt="Greenlife 3,4kg 12V 12AH" class="hero-battery hb-34" />
+      <img src="img/battery-37kg.svg" alt="Greenlife 3,7kg 12V 12AH" class="hero-battery hb-37" />
+      <img src="img/battery-52kg.svg" alt="Greenlife 5,2kg 12V 20AH" class="hero-battery hb-52" />
     </div>
   </div>
 </section>
@@ -275,6 +282,10 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
           Baterai yang mulai drop nggak langsung mati total. Biasanya muncul lewat gejala kecil yang menumpuk pelan-pelan
           — sampai sepeda benar-benar terasa loyo dan pemakaian harian mulai terganggu.
         </p>
+        <!-- REPLACE (opsional): foto/ilustrasi baterai lama vs baru, atau grafik degradasi kapasitas -->
+        <div class="problem-illust">
+          <img src="img/battery-drop.svg" alt="Ilustrasi siklus baterai mulai drop: 100% → 70% → 40% → habis" />
+        </div>
         <div class="problem-close">
           <strong>Kalau gejalanya sudah seperti ini,</strong> mengganti baterai bisa jadi solusi
           agar sepeda listrik kembali nyaman dipakai.
@@ -317,6 +328,11 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
       </p>
     </div>
 
+    <!-- REPLACE (opsional): infografik / render asli sistem 48V dari brand Greenlife -->
+    <div class="diagram">
+      <img src="img/diagram-48v.svg" alt="Diagram sistem 48V: 4 baterai 12V dirangkai seri" />
+    </div>
+
     <div class="cta-row">
       <a href="#konsultasi" class="btn btn-primary btn-lg">Cek Kebutuhan Baterai Saya <span class="arrow">→</span></a>
       <a href="#produk" class="btn btn-ghost btn-lg">Lihat Pilihan Produk</a>
@@ -337,7 +353,11 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
 
       <!-- Produk 1 -->
       <div class="product-card">
-        <div class="visual"><div class="battery b-3"><div class="brand">Greenlife</div><div class="wt">3kg</div><div class="spec">12V · 12AH</div></div></div>
+        <!-- REPLACE: foto produk asli Greenlife 3kg (idealnya angle 3/4, background bersih) -->
+        <div class="visual">
+          <span class="placeholder-note">Foto Produk</span>
+          <img src="img/battery-3kg.svg" alt="Baterai Greenlife 3kg 12V 12AH" />
+        </div>
         <div class="tag-row">
           <span class="tag">12V</span>
           <span class="tag amber">12AH</span>
@@ -361,7 +381,11 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
 
       <!-- Produk 2 -->
       <div class="product-card">
-        <div class="visual"><div class="battery b-34"><div class="brand">Greenlife</div><div class="wt">3,4kg</div><div class="spec">12V · 12AH</div></div></div>
+        <!-- REPLACE: foto produk asli Greenlife 3,4kg -->
+        <div class="visual">
+          <span class="placeholder-note">Foto Produk</span>
+          <img src="img/battery-34kg.svg" alt="Baterai Greenlife 3,4kg 12V 12AH" />
+        </div>
         <div class="tag-row">
           <span class="tag">12V</span>
           <span class="tag amber">12AH</span>
@@ -385,7 +409,11 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
 
       <!-- Produk 3 -->
       <div class="product-card">
-        <div class="visual"><div class="battery b-37"><div class="brand">Greenlife</div><div class="wt">3,7kg</div><div class="spec">12V · 12AH</div></div></div>
+        <!-- REPLACE: foto produk asli Greenlife 3,7kg (KONFIRMASI SPEC dulu — brief kamu tandain "??") -->
+        <div class="visual">
+          <span class="placeholder-note">Foto Produk</span>
+          <img src="img/battery-37kg.svg" alt="Baterai Greenlife 3,7kg 12V 12AH" />
+        </div>
         <div class="tag-row">
           <span class="tag">12V</span>
           <span class="tag amber">12AH</span>
@@ -409,7 +437,11 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
 
       <!-- Produk 4 -->
       <div class="product-card">
-        <div class="visual"><div class="battery b-52"><div class="brand">Greenlife</div><div class="wt">5,2kg</div><div class="spec">12V · 20AH</div></div></div>
+        <!-- REPLACE: foto produk asli Greenlife 5,2kg (varian 20AH — kapasitas terbesar) -->
+        <div class="visual">
+          <span class="placeholder-note">Foto Produk</span>
+          <img src="img/battery-52kg.svg" alt="Baterai Greenlife 5,2kg 12V 20AH" />
+        </div>
         <div class="tag-row">
           <span class="tag">12V</span>
           <span class="tag amber">20AH</span>
@@ -537,6 +569,11 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
           <li>Ruang baterai di dek atau bodi sepeda</li>
         </ul>
       </div>
+    </div>
+
+    <!-- REPLACE (opsional): foto sepeda listrik dengan callout ke slot baterai / port charger / dll -->
+    <div class="diagram diagram-forest">
+      <img src="img/ebike-anatomy.svg" alt="Diagram anatomi sepeda listrik: battery compartment, motor, controller, charger port" />
     </div>
 
     <div class="cta-row">
