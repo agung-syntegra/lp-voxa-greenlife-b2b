@@ -1,0 +1,17 @@
+{
+  "name": "posterpop-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PosterPop landing page — static site served by a tiny Express server (Railway-ready).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
