@@ -46,7 +46,8 @@ a{color:inherit;text-decoration:none}
 .nav{position:sticky;top:0;z-index:50;background:rgba(238,243,230,.85);backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid rgba(15,58,38,.08)}
 .nav-in{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
 .logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em;font-size:18px}
-.logo-mark{width:28px;height:28px;border-radius:8px;background:var(--forest);display:grid;place-items:center;color:var(--amber);font-family:var(--display);font-weight:800;font-size:16px;line-height:1;letter-spacing:-.02em}
+.logo img{height:38px;width:auto;display:block;transition:transform .2s ease}
+.logo:hover img{transform:scale(1.02)}
 .nav-cta{display:flex;gap:10px;align-items:center}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;font-weight:600;font-size:14.5px;letter-spacing:-.005em;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,background .2s ease,box-shadow .2s ease,color .2s;white-space:nowrap}
 .btn:hover{transform:translateY(-1px)}
@@ -204,7 +205,9 @@ section{padding:96px 0}
 footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
 .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
 .foot .brand{max-width:360px}
-.foot .brand p{margin:8px 0 0;color:rgba(255,255,255,.6);font-size:14px}
+.foot .brand .logo{padding:14px 20px;background:rgba(255,255,255,.94);border-radius:14px;display:inline-flex;box-shadow:0 12px 24px -12px rgba(0,0,0,.4)}
+.foot .brand .logo img{height:52px}
+.foot .brand p{margin:14px 0 0;color:rgba(255,255,255,.62);font-size:14px}
 .foot ul{list-style:none;margin:0;padding:0;display:flex;gap:22px;font-size:14px;flex-wrap:wrap}
 .foot ul a:hover{color:#fff}
 .copy{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.08);font-size:12.5px;color:rgba(255,255,255,.5);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -222,9 +225,8 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
 <!-- NAV -->
 <header class="nav">
   <div class="wrap nav-in">
-    <a class="logo" href="#">
-      <span class="logo-mark">V</span>
-      VOXA · Greenlife
+    <a class="logo" href="#" aria-label="VOXA Greenlife Battery — beranda">
+      <img src="img/logo-voxa-gl.png" alt="VOXA Greenlife Battery" />
     </a>
     <div class="nav-cta">
       <a href="#produk" class="btn btn-ghost">Lihat Produk</a>
@@ -710,9 +712,8 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
 <footer>
   <div class="wrap foot">
     <div class="brand">
-      <div class="logo" style="color:#fff">
-        <span class="logo-mark">V</span>
-        VOXA · Greenlife
+      <div class="logo" aria-label="VOXA Greenlife Battery">
+        <img src="img/logo-voxa-gl.png" alt="VOXA Greenlife Battery" />
       </div>
       <p>Baterai Greenlife 12V untuk pengguna sepeda listrik — konsultasi, penggantian baterai, cek kompatibilitas.</p>
     </div>
