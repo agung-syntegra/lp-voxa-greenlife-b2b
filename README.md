@@ -7,11 +7,11 @@ Landing page distributor baterai sepeda listrik B2B. Single-page HTML statis, di
 ```bash
 npm install
 npm start
-# buka http://localhost:5758
+# buka http://localhost:5757
 ```
 
-Port default `5758` dipilih supaya tidak bentrok dengan project lain di `C:\SYNTEGRA`
-(3000 = website-syntegra / lp-syntia / mom-landing, 3001 = syntegra-pos, 5757 = lp-voxa-greenlife-b2c).
+Port default `5757` dipilih supaya tidak bentrok dengan project lain di `C:\SYNTEGRA`
+(3000 = website-syntegra / lp-syntia / mom-landing, 3001 = syntegra-pos, 5758 = lp-voxa-greenlife-b2c).
 Override dengan `PORT=6000 npm start`. Di Railway, `$PORT` di-inject otomatis
 dan mengabaikan default ini.
 
