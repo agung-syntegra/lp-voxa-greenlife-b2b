@@ -131,6 +131,10 @@ section{padding:96px 0}
 .product-card .fits li{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink)}
 .product-card .fits li::before{content:"✓";flex-shrink:0;color:var(--leaf-dark);font-weight:800;font-family:var(--display)}
 .product-card .highlight{background:var(--green-soft);border-left:3px solid var(--leaf-dark);border-radius:0 12px 12px 0;padding:14px 16px;font-size:14px;color:var(--forest);margin-top:auto}
+.product-card .power-rec{display:flex;align-items:center;gap:10px;font-family:var(--display);font-size:14px;color:var(--forest);background:linear-gradient(90deg,rgba(242,185,28,.16),rgba(242,185,28,.04));border:1px solid rgba(242,185,28,.3);border-radius:10px;padding:10px 14px;margin-top:-4px}
+.product-card .power-rec .bolt{width:22px;height:22px;border-radius:50%;background:var(--amber);color:var(--forest);display:grid;place-items:center;font-size:12px;font-weight:800;flex-shrink:0}
+.product-card .power-rec strong{font-weight:800;color:var(--forest);letter-spacing:-.01em}
+.product-card .power-rec .note{display:block;font-family:var(--sans);font-size:12.5px;font-weight:500;color:var(--ink-soft);margin-top:3px;letter-spacing:0}
 .product-card .internal-note{background:rgba(242,185,28,.15);border:1px dashed var(--amber-dark);border-radius:12px;padding:12px 14px;font-size:12.5px;color:var(--forest);font-family:var(--mono);letter-spacing:.02em}
 @media (max-width:900px){.product-grid{grid-template-columns:1fr}}
 
@@ -380,7 +384,11 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
           <span class="tag">3kg</span>
         </div>
         <h3>Greenlife 3kg 12V 12AH</h3>
-        <p>Opsi baterai 12AH dengan bobot lebih ringan untuk segmen pengguna harian ringan.</p>
+        <div class="power-rec">
+          <span class="bolt">⚡</span>
+          <span>Untuk sepeda listrik <strong>di bawah 300W</strong></span>
+        </div>
+        <p>Opsi baterai 12AH dengan bobot lebih ringan. Cocok untuk motor entry-level yang butuh baterai pengganti hemat tanpa mengorbankan kompatibilitas.</p>
         <div class="fits">
           <h5>Potensi pasar</h5>
           <ul>
@@ -408,7 +416,11 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
           <span class="tag">3,4kg</span>
         </div>
         <h3>Greenlife 3,4kg 12V 12AH</h3>
-        <p>Varian 12AH yang cocok untuk kebutuhan stok reguler bagi toko, dealer, atau bengkel sepeda listrik.</p>
+        <div class="power-rec">
+          <span class="bolt">⚡</span>
+          <span>Untuk sepeda listrik <strong>350W ke atas</strong></span>
+        </div>
+        <p>Varian 12AH untuk stok reguler toko, dealer, atau bengkel — motor kelas menengah yang butuh baterai standar dengan bobot solid.</p>
         <div class="fits">
           <h5>Potensi pasar</h5>
           <ul>
@@ -436,17 +448,25 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
           <span class="tag">3,7kg</span>
         </div>
         <h3>Greenlife 3,7kg 12V 12AH</h3>
-        <p>Varian 12AH dengan bobot lebih besar. Bagian ini sebaiknya dipakai setelah spesifikasinya dipastikan.</p>
+        <div class="power-rec">
+          <span class="bolt">⚡</span>
+          <span>
+            Untuk sepeda listrik <strong>350W – 500W</strong>
+            <span class="note">Bisa juga dipakai untuk 350W — performa lebih powerful dibanding 3,4kg.</span>
+          </span>
+        </div>
+        <p>Varian 12AH premium dengan bobot lebih besar. Cocok jadi opsi upgrade dari 3,4kg untuk pelanggan yang ingin tenaga lebih di kelas motor 350W, atau yang punya motor 400W–500W.</p>
         <div class="fits">
           <h5>Potensi pasar</h5>
           <ul>
+            <li>Pengguna motor 350W – 500W</li>
+            <li>Pelanggan 350W yang ingin performa lebih powerful dibanding 3,4kg</li>
             <li>Pelanggan yang mencari opsi 12AH lebih solid</li>
-            <li>Bengkel yang butuh variasi stok</li>
-            <li>Pengguna yang ingin upgrade dalam kelas 12AH</li>
+            <li>Bengkel yang butuh variasi stok kelas menengah–atas</li>
           </ul>
         </div>
-        <div class="internal-note">
-          [Catatan internal] Pastikan dulu varian 3,7kg ini valid sebelum dipakai di landing page final.
+        <div class="highlight">
+          Pilihan premium di kelas 12AH — lebih powerful, lebih solid, cocok jadi upsell dari 3,4kg.
         </div>
       </div>
 
@@ -463,7 +483,11 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
           <span class="tag">5,2kg</span>
         </div>
         <h3>Greenlife 5,2kg 12V 20AH</h3>
-        <p>Varian 20AH untuk pelanggan yang membutuhkan kapasitas lebih besar dan pemakaian lebih intens.</p>
+        <div class="power-rec">
+          <span class="bolt">⚡</span>
+          <span>Untuk sepeda listrik <strong>500W – 650W</strong></span>
+        </div>
+        <p>Varian 20AH high-power untuk motor kelas atas yang butuh kapasitas maksimum. Cocok untuk pemakaian intens, jarak tempuh panjang, dan pengguna yang sering bawa beban.</p>
         <div class="fits">
           <h5>Potensi pasar</h5>
           <ul>
@@ -499,6 +523,7 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
             <th>Voltase</th>
             <th>Kapasitas</th>
             <th>Bobot</th>
+            <th>Daya Motor</th>
             <th>Segmentasi Pelanggan</th>
           </tr>
         </thead>
@@ -508,28 +533,32 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
             <td>12V</td>
             <td>12AH</td>
             <td>3kg</td>
-            <td>Harga lebih hemat, pemakaian ringan</td>
+            <td>&lt; 300W</td>
+            <td>Motor entry-level, pemakaian ringan</td>
           </tr>
           <tr>
             <td class="prod-name">Greenlife 3,4kg</td>
             <td>12V</td>
             <td>12AH</td>
             <td>3,4kg</td>
-            <td>Penggantian standar</td>
+            <td>350W ke atas</td>
+            <td>Penggantian standar kelas menengah</td>
           </tr>
           <tr>
             <td class="prod-name">Greenlife 3,7kg</td>
             <td>12V</td>
             <td>12AH</td>
             <td>3,7kg</td>
-            <td>Opsi 12AH lebih solid</td>
+            <td>350W – 500W</td>
+            <td>Opsi 12AH premium, upgrade dari 3,4kg</td>
           </tr>
           <tr>
             <td class="prod-name">Greenlife 5,2kg</td>
             <td>12V</td>
             <td><span class="cap-lg">20AH</span></td>
             <td>5,2kg</td>
-            <td>Kapasitas lebih besar, pemakaian intens</td>
+            <td>500W – 650W</td>
+            <td>Motor high-power, pemakaian intens</td>
           </tr>
         </tbody>
       </table>
@@ -850,8 +879,13 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
 
       <details>
         <summary>Varian mana yang paling cocok untuk stok awal? <span class="plus">+</span></summary>
-        <p>Untuk stok awal, varian 12V 12AH bisa menjadi pilihan karena umum digunakan. Namun, 12V 20AH juga menarik untuk pelanggan yang mencari kapasitas lebih besar.</p>
-      </details>
+        <p>Rekomendasi stok awal disesuaikan dengan segmentasi motor pelanggan di wilayah mitra:</p>
+        <ul style="margin:8px 0 0;padding-left:20px;color:var(--ink-soft);font-size:15px;line-height:1.7">
+          <li><strong style="color:var(--forest)">3,4kg (12AH)</strong> — motor 350W ke atas, permintaan paling umum untuk penggantian standar.</li>
+          <li><strong style="color:var(--forest)">3kg (12AH)</strong> — motor entry-level di bawah 300W, opsi hemat.</li>
+          <li><strong style="color:var(--forest)">3,7kg (12AH)</strong> — motor 350W–500W, opsi upsell untuk pelanggan yang butuh performa lebih.</li>
+          <li><strong style="color:var(--forest)">5,2kg (20AH)</strong> — motor 500W–650W high-power, nilai transaksi tertinggi.</li>
+        </ul></details>
 
       <details>
         <summary>Apakah tersedia materi jualan? <span class="plus">+</span></summary>
