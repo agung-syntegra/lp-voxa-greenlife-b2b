@@ -5,7 +5,7 @@
       "name": "voxa",
       "runtimeExecutable": "node",
       "runtimeArgs": ["server.js"],
-      "port": 5757
+      "port": 5758
     }
   ]
 }

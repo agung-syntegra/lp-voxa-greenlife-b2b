@@ -2,7 +2,7 @@ const express = require('express');
 const path = require('path');
 
 const app = express();
-const PORT = process.env.PORT || 5757;
+const PORT = process.env.PORT || 5758;
 
 app.use(express.static(path.join(__dirname), {
   extensions: ['html'],
@@ -12,5 +12,5 @@ app.use(express.static(path.join(__dirname), {
 app.get('/health', (_req, res) => res.status(200).send('ok'));
 
 app.listen(PORT, '0.0.0.0', () => {
-  console.log(`posterpop-landing listening on :${PORT}`);
+  console.log(`lp-voxa-greenlife-b2b listening on :${PORT}`);
 });

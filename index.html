@@ -191,6 +191,20 @@ section{padding:96px 0}
 .support-item::before{content:"✓";flex-shrink:0;width:26px;height:26px;border-radius:8px;background:var(--leaf);color:#fff;font-weight:800;font-family:var(--display);display:grid;place-items:center;font-size:13px}
 @media (max-width:720px){.support-grid{grid-template-columns:1fr}}
 
+/* TESTIMONI */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.testi-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:18px;position:relative;transition:transform .2s ease,box-shadow .2s ease}
+.testi-card:hover{transform:translateY(-4px);box-shadow:0 30px 50px -35px rgba(15,58,38,.4)}
+.testi-card .placeholder-note{top:12px;right:12px}
+.testi-card .stars{color:var(--amber);font-size:16px;letter-spacing:2px}
+.testi-card blockquote{margin:0;font-family:var(--serif);font-size:18px;line-height:1.5;color:var(--forest);font-style:italic;font-weight:600}
+.testi-card blockquote::before{content:"“";color:var(--leaf);font-family:var(--serif);font-size:38px;line-height:0;vertical-align:-12px;margin-right:4px}
+.testi-meta{margin-top:auto;display:flex;align-items:center;gap:12px;padding-top:16px;border-top:1px solid var(--line)}
+.testi-avatar{flex-shrink:0;width:44px;height:44px;border-radius:50%;background:var(--forest);color:var(--amber);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:16px;letter-spacing:-.02em}
+.testi-name{font-family:var(--display);font-weight:700;font-size:15px;color:var(--forest);letter-spacing:-.01em;line-height:1.2}
+.testi-role{font-size:12.5px;color:var(--ink-mute);margin-top:3px}
+@media (max-width:900px){.testi-grid{grid-template-columns:1fr}}
+
 /* LEAD FORM */
 .lead-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
 .lead-copy{color:var(--ink-soft);font-size:16px;line-height:1.65}
@@ -668,8 +682,75 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
   </div>
 </section>
 
+<!-- TESTIMONI -->
+<!-- ⚠️ SEMUA ISI DI SECTION INI PLACEHOLDER — ganti dengan testimoni real dari mitra sebelum push ke production -->
+<section class="sec-white" id="testimoni">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Cerita mitra</span>
+      <h2 class="h2">Yang <em>Sudah Jalan</em> Bersama Greenlife.</h2>
+      <p class="lede">Feedback ringkas dari mitra reseller, bengkel, dan dealer yang sudah mengambil stok Greenlife.</p>
+    </div>
+
+    <div class="testi-grid">
+
+      <!-- Kartu 1 — REPLACE dengan testimoni mitra reseller/online -->
+      <div class="testi-card">
+        <span class="placeholder-note">Placeholder</span>
+        <div class="stars">★★★★★</div>
+        <blockquote>
+          Baterai Greenlife jadi produk yang paling sering ditanya di WhatsApp saya. Pelanggan datang karena sepedanya
+          udah lemot — begitu dikasih arahan varian yang cocok, mereka langsung deal.
+        </blockquote>
+        <div class="testi-meta">
+          <div class="testi-avatar">R</div>
+          <div>
+            <div class="testi-name">Rizky Ardiansyah</div>
+            <div class="testi-role">Reseller Online · Bandung</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kartu 2 — REPLACE dengan testimoni mitra bengkel -->
+      <div class="testi-card">
+        <span class="placeholder-note">Placeholder</span>
+        <div class="stars">★★★★★</div>
+        <blockquote>
+          Pelanggan yang datang keluhannya rata-rata sama: jarak tempuh turun. Sekarang saya bisa langsung tawarkan
+          penggantian — Greenlife 12AH untuk kebutuhan standar, 20AH untuk yang butuh lebih.
+        </blockquote>
+        <div class="testi-meta">
+          <div class="testi-avatar">B</div>
+          <div>
+            <div class="testi-name">Budi Santoso</div>
+            <div class="testi-role">Bengkel Sepeda Listrik · Yogyakarta</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kartu 3 — REPLACE dengan testimoni mitra dealer/distributor -->
+      <div class="testi-card">
+        <span class="placeholder-note">Placeholder</span>
+        <div class="stars">★★★★★</div>
+        <blockquote>
+          Varian 12V-nya jelas — 12AH sama 20AH cukup untuk melayani hampir semua permintaan pelanggan di wilayah kami.
+          Dukungan info produk dari tim B2B juga bantu waktu jelasin ke customer.
+        </blockquote>
+        <div class="testi-meta">
+          <div class="testi-avatar">D</div>
+          <div>
+            <div class="testi-name">Dedi Kurniawan</div>
+            <div class="testi-role">Dealer Sepeda Listrik · Surabaya</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <!-- LEAD FORM -->
-<section class="sec-white" id="mitra">
+<section class="sec-cream" id="mitra">
   <div class="wrap">
     <div class="section-head">
       <span class="kicker">Daftar mitra</span>
@@ -753,7 +834,7 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
 </section>
 
 <!-- FAQ B2B -->
-<section class="sec-cream" id="faq">
+<section class="sec-white" id="faq">
   <div class="wrap">
     <div class="section-head">
       <span class="kicker">Pertanyaan mitra</span>
@@ -816,6 +897,7 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
     <ul>
       <li><a href="#varian">Varian</a></li>
       <li><a href="#skema">Skema Kemitraan</a></li>
+      <li><a href="#testimoni">Cerita Mitra</a></li>
       <li><a href="#mitra">Daftar Mitra</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
