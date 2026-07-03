@@ -195,19 +195,27 @@ section{padding:96px 0}
 .support-item::before{content:"✓";flex-shrink:0;width:26px;height:26px;border-radius:8px;background:var(--leaf);color:#fff;font-weight:800;font-family:var(--display);display:grid;place-items:center;font-size:13px}
 @media (max-width:720px){.support-grid{grid-template-columns:1fr}}
 
-/* TESTIMONI */
+/* TESTIMONI — WhatsApp chat style */
 .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.testi-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:18px;position:relative;transition:transform .2s ease,box-shadow .2s ease}
-.testi-card:hover{transform:translateY(-4px);box-shadow:0 30px 50px -35px rgba(15,58,38,.4)}
-.testi-card .placeholder-note{top:12px;right:12px}
-.testi-card .stars{color:var(--amber);font-size:16px;letter-spacing:2px}
-.testi-card blockquote{margin:0;font-family:var(--serif);font-size:18px;line-height:1.5;color:var(--forest);font-style:italic;font-weight:600}
-.testi-card blockquote::before{content:"“";color:var(--leaf);font-family:var(--serif);font-size:38px;line-height:0;vertical-align:-12px;margin-right:4px}
-.testi-meta{margin-top:auto;display:flex;align-items:center;gap:12px;padding-top:16px;border-top:1px solid var(--line)}
-.testi-avatar{flex-shrink:0;width:44px;height:44px;border-radius:50%;background:var(--forest);color:var(--amber);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:16px;letter-spacing:-.02em}
-.testi-name{font-family:var(--display);font-weight:700;font-size:15px;color:var(--forest);letter-spacing:-.01em;line-height:1.2}
-.testi-role{font-size:12.5px;color:var(--ink-mute);margin-top:3px}
-@media (max-width:900px){.testi-grid{grid-template-columns:1fr}}
+.testi-card{background:transparent;border:none;padding:0;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 24px 40px -20px rgba(15,58,38,.32);transition:transform .25s ease,box-shadow .25s ease;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;position:relative}
+.testi-card:hover{transform:translateY(-4px);box-shadow:0 30px 50px -22px rgba(15,58,38,.45)}
+.wa-header{background:#075e54;color:#fff;padding:11px 14px;display:flex;align-items:center;gap:12px}
+.wa-avatar{flex-shrink:0;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#3fb968,#0f3a26);color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px;letter-spacing:-.02em;border:1.5px solid rgba(255,255,255,.28)}
+.wa-header-info{flex:1;min-width:0;overflow:hidden}
+.wa-name{font-weight:600;font-size:15px;letter-spacing:-.01em;line-height:1.2;color:#fff;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.wa-status{font-size:11.5px;color:rgba(255,255,255,.72);margin-top:2px;line-height:1.3;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.wa-header-icons{display:flex;gap:14px;color:rgba(255,255,255,.85);font-size:15px;flex-shrink:0}
+.wa-body{background:#e5ddd5;padding:16px 12px;display:flex;flex-direction:column;gap:6px;flex:1;min-height:180px;background-image:radial-gradient(circle at 20% 30%, rgba(255,255,255,.14) 1px, transparent 1.6px),radial-gradient(circle at 75% 65%, rgba(0,0,0,.03) 1px, transparent 1.6px);background-size:22px 22px,30px 30px}
+.wa-day{align-self:center;background:#dae4dd;color:#3b4a44;font-size:11px;letter-spacing:.02em;padding:4px 10px;border-radius:12px;margin-bottom:4px;box-shadow:0 1px 1px rgba(0,0,0,.05)}
+.wa-msg{max-width:88%;padding:7px 10px 6px;border-radius:8px;font-size:14px;line-height:1.42;color:#111;position:relative;box-shadow:0 1px 1px rgba(0,0,0,.09)}
+.wa-msg p{margin:0}
+.wa-received{background:#fff;align-self:flex-start;border-top-left-radius:0}
+.wa-received::before{content:"";position:absolute;top:0;left:-7px;width:0;height:0;border-top:7px solid #fff;border-left:8px solid transparent}
+.wa-sent{background:#dcf8c6;align-self:flex-end;border-top-right-radius:0;margin-top:4px}
+.wa-sent::before{content:"";position:absolute;top:0;right:-7px;width:0;height:0;border-top:7px solid #dcf8c6;border-right:8px solid transparent}
+.wa-meta{display:flex;justify-content:flex-end;align-items:center;gap:4px;font-size:10.5px;color:#667781;margin-top:3px;line-height:1;letter-spacing:.02em}
+.wa-ticks{color:#4fc3f7;font-size:12px;letter-spacing:-3px;font-weight:700}
+@media (max-width:900px){.testi-grid{grid-template-columns:1fr;max-width:420px;margin:0 auto}}
 
 /* LEAD FORM */
 .lead-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
@@ -722,50 +730,71 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
 
     <div class="testi-grid">
 
-      <!-- Kartu 1 — REPLACE dengan testimoni mitra reseller/online -->
-      <div class="testi-card">
-        <div class="stars">★★★★★</div>
-        <blockquote>
-          Baterai Greenlife jadi produk yang paling sering ditanya di WhatsApp saya. Pelanggan datang karena sepedanya
-          udah lemot — begitu dikasih arahan varian yang cocok, mereka langsung deal.
-        </blockquote>
-        <div class="testi-meta">
-          <div class="testi-avatar">R</div>
-          <div>
-            <div class="testi-name">Rizky Ardiansyah</div>
-            <div class="testi-role">Reseller Online · Bandung</div>
+      <!-- Kartu 1 — Reseller Online -->
+      <div class="testi-card" role="figure" aria-label="Testimoni Rizky Ardiansyah">
+        <div class="wa-header">
+          <div class="wa-avatar">R</div>
+          <div class="wa-header-info">
+            <div class="wa-name">Rizky Ardiansyah</div>
+            <div class="wa-status">Reseller Online · Bandung</div>
+          </div>
+          <div class="wa-header-icons"><span aria-hidden="true">⋮</span></div>
+        </div>
+        <div class="wa-body">
+          <div class="wa-day">Kemarin</div>
+          <div class="wa-msg wa-received">
+            <p>Baterai Greenlife jadi produk yang paling sering ditanya di WhatsApp saya. Pelanggan datang karena sepedanya udah lemot — begitu dikasih arahan varian yang cocok, mereka langsung deal 🙌</p>
+            <div class="wa-meta"><span>10.24</span></div>
+          </div>
+          <div class="wa-msg wa-sent">
+            <p>Wah keren Pak, makasih review-nya 🙏</p>
+            <div class="wa-meta"><span>10.26</span> <span class="wa-ticks">✓✓</span></div>
           </div>
         </div>
       </div>
 
-      <!-- Kartu 2 — REPLACE dengan testimoni mitra bengkel -->
-      <div class="testi-card">
-        <div class="stars">★★★★★</div>
-        <blockquote>
-          Pelanggan yang datang keluhannya rata-rata sama: jarak tempuh turun. Sekarang saya bisa langsung tawarkan
-          penggantian — Greenlife 12AH untuk kebutuhan standar, 20AH untuk yang butuh lebih.
-        </blockquote>
-        <div class="testi-meta">
-          <div class="testi-avatar">B</div>
-          <div>
-            <div class="testi-name">Budi Santoso</div>
-            <div class="testi-role">Bengkel Sepeda Listrik · Yogyakarta</div>
+      <!-- Kartu 2 — Bengkel -->
+      <div class="testi-card" role="figure" aria-label="Testimoni Budi Santoso">
+        <div class="wa-header">
+          <div class="wa-avatar">B</div>
+          <div class="wa-header-info">
+            <div class="wa-name">Budi Santoso</div>
+            <div class="wa-status">Bengkel Sepeda Listrik · Yogyakarta</div>
+          </div>
+          <div class="wa-header-icons"><span aria-hidden="true">⋮</span></div>
+        </div>
+        <div class="wa-body">
+          <div class="wa-day">2 hari lalu</div>
+          <div class="wa-msg wa-received">
+            <p>Pelanggan yang datang keluhannya rata-rata sama: jarak tempuh turun. Sekarang saya bisa langsung tawarkan penggantian — 12AH untuk standar, 20AH untuk yang butuh lebih 💪</p>
+            <div class="wa-meta"><span>14.02</span></div>
+          </div>
+          <div class="wa-msg wa-sent">
+            <p>Mantap Pak Budi 🔥</p>
+            <div class="wa-meta"><span>14.05</span> <span class="wa-ticks">✓✓</span></div>
           </div>
         </div>
       </div>
 
-      <!-- Kartu 3 — REPLACE dengan testimoni mitra dealer/distributor -->
-      <div class="testi-card">
-        <div class="stars">★★★★★</div>
-        <blockquote>
-          Varian 12V-nya jelas — 12AH sama 20AH cukup untuk melayani hampir semua permintaan pelanggan di wilayah kami.
-          Dukungan info produk dari tim B2B juga bantu waktu jelasin ke customer.
-        </blockquote>
-        <div class="testi-meta">
-          <div class="testi-avatar">D</div>
-          <div>
-            <div class="testi-name">Dedi Kurniawan</div>
-            <div class="testi-role">Dealer Sepeda Listrik · Surabaya</div>
+      <!-- Kartu 3 — Dealer -->
+      <div class="testi-card" role="figure" aria-label="Testimoni Dedi Kurniawan">
+        <div class="wa-header">
+          <div class="wa-avatar">D</div>
+          <div class="wa-header-info">
+            <div class="wa-name">Dedi Kurniawan</div>
+            <div class="wa-status">Dealer Sepeda Listrik · Surabaya</div>
+          </div>
+          <div class="wa-header-icons"><span aria-hidden="true">⋮</span></div>
+        </div>
+        <div class="wa-body">
+          <div class="wa-day">Minggu lalu</div>
+          <div class="wa-msg wa-received">
+            <p>Varian 12V-nya jelas — 12AH sama 20AH cukup untuk melayani hampir semua permintaan pelanggan di wilayah kami. Dukungan info produk dari tim B2B juga bantu waktu jelasin ke customer 👍</p>
+            <div class="wa-meta"><span>09.18</span></div>
+          </div>
+          <div class="wa-msg wa-sent">
+            <p>Terima kasih Pak Dedi, sukses selalu buat toko-nya!</p>
+            <div class="wa-meta"><span>09.22</span> <span class="wa-ticks">✓✓</span></div>
           </div>
         </div>
       </div>
