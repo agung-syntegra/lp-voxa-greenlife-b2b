@@ -179,6 +179,19 @@ section{padding:96px 0}
 .scheme-card p{margin:0;color:var(--ink-soft);font-size:14.5px;line-height:1.6}
 @media (max-width:720px){.scheme-grid{grid-template-columns:1fr}}
 
+/* SCHEME SPECIAL OFFER */
+.scheme-offer{margin-top:24px;background:var(--forest);color:#fff;border-radius:22px;padding:30px 32px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;position:relative;overflow:hidden}
+.scheme-offer::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 220px at 100% 0%, rgba(242,185,28,.16), transparent 60%),radial-gradient(500px 200px at 0% 100%, rgba(63,185,104,.14), transparent 60%);pointer-events:none}
+.scheme-offer .badge-lg{position:relative;width:60px;height:60px;border-radius:16px;background:var(--amber);color:var(--forest);display:grid;place-items:center;font-size:26px;font-weight:800;flex-shrink:0}
+.scheme-offer .content{position:relative}
+.scheme-offer .kicker-amber{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+.scheme-offer h3{font-family:var(--display);font-weight:800;font-size:24px;letter-spacing:-.02em;margin:8px 0 16px;color:#fff;line-height:1.15}
+.scheme-offer ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.scheme-offer li{display:flex;gap:12px;font-size:15px;color:rgba(255,255,255,.85);line-height:1.5}
+.scheme-offer li::before{content:"✓";flex-shrink:0;width:24px;height:24px;border-radius:50%;background:var(--leaf);color:var(--forest);font-weight:800;font-family:var(--display);display:grid;place-items:center;font-size:13px;margin-top:1px}
+.scheme-offer li strong{color:#fff;font-weight:700}
+@media (max-width:640px){.scheme-offer{grid-template-columns:1fr;padding:24px}.scheme-offer h3{font-size:21px}}
+
 /* SALES ANGLE */
 .sales-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
 .sales-copy{color:var(--ink-soft);font-size:16.5px;line-height:1.7}
@@ -668,6 +681,18 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
         <span class="badge">Skema 04</span>
         <h3>Distributor Wilayah</h3>
         <p>Cocok untuk mitra dengan jaringan penjualan lebih besar dan kebutuhan stok volume.</p>
+      </div>
+    </div>
+
+    <div class="scheme-offer">
+      <div class="badge-lg" aria-hidden="true">★</div>
+      <div class="content">
+        <span class="kicker-amber">Penawaran khusus</span>
+        <h3>Peluang Kerja Sama yang Lebih Besar.</h3>
+        <ul>
+          <li>Terbuka kesempatan menjadi <strong>mitra distributor khusus wilayah</strong> — mencakup area kabupaten, kota, atau provinsi tertentu.</li>
+          <li>Tersedia <strong>diskon harga khusus</strong> untuk distributor besar dengan volume order tinggi.</li>
+        </ul>
       </div>
     </div>
 
