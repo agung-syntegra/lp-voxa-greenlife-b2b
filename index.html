@@ -76,15 +76,11 @@ h1.hero-title{font-family:var(--display);font-weight:800;font-size:clamp(38px,5.
 .hero-sub + .hero-sub{margin-top:14px}
 .hero-ctas{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
 .hero-tag{margin-top:30px;color:rgba(255,255,255,.62);font-size:13px}
-.hero-visual{position:relative;display:flex;align-items:flex-end;justify-content:center;gap:14px;padding:12px}
-.hero-battery{max-width:100%;height:auto;filter:drop-shadow(0 20px 30px rgba(0,0,0,.35));transition:transform .3s ease}
-.hero-battery:hover{transform:translateY(-6px)}
-.hero-battery.hb-3  {width:110px}
-.hero-battery.hb-34 {width:118px}
-.hero-battery.hb-37 {width:126px}
-.hero-battery.hb-52 {width:150px}
-@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-visual{padding-top:20px}}
-@media (max-width:520px){.hero-battery.hb-3,.hero-battery.hb-34,.hero-battery.hb-37{width:78px}.hero-battery.hb-52{width:100px}}
+.hero-visual{position:relative;display:flex;align-items:center;justify-content:center;padding:8px}
+.hero-image{width:100%;max-width:520px;height:auto;border-radius:22px;box-shadow:0 30px 60px -20px rgba(0,0,0,.4),0 12px 24px -12px rgba(15,58,38,.35);transition:transform .3s ease}
+.hero-image:hover{transform:translateY(-4px)}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-visual{padding-top:20px}.hero-image{max-width:460px}}
+@media (max-width:520px){.hero-image{max-width:100%;border-radius:18px}}
 
 /* SECTION BASE */
 section{padding:96px 0}
@@ -352,11 +348,8 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
       </div>
     </div>
     <!-- REPLACE: idealnya foto komposisi 4 produk Greenlife di studio (background transparan/gelap) -->
-    <div class="hero-visual" aria-hidden="true">
-      <img src="img/battery-3kg.svg"  alt="Greenlife 3kg 12V 12AH"   class="hero-battery hb-3" />
-      <img src="img/battery-34kg.svg" alt="Greenlife 3,4kg 12V 12AH" class="hero-battery hb-34" />
-      <img src="img/battery-37kg.svg" alt="Greenlife 3,7kg 12V 12AH" class="hero-battery hb-37" />
-      <img src="img/battery-52kg.svg" alt="Greenlife 5,2kg 12V 20AH" class="hero-battery hb-52" />
+    <div class="hero-visual">
+      <img src="img/hero.jpg" alt="Baterai Voxa Greenlife dengan sepeda listrik — pengendara wanita di kota" class="hero-image" />
     </div>
   </div>
 </section>
