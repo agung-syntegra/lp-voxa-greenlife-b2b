@@ -186,7 +186,10 @@ section{padding:96px 0}
 .scheme-offer li{display:flex;gap:12px;font-size:15px;color:rgba(255,255,255,.85);line-height:1.5}
 .scheme-offer li::before{content:"✓";flex-shrink:0;width:24px;height:24px;border-radius:50%;background:var(--leaf);color:var(--forest);font-weight:800;font-family:var(--display);display:grid;place-items:center;font-size:13px;margin-top:1px}
 .scheme-offer li strong{color:#fff;font-weight:700}
-@media (max-width:640px){.scheme-offer{grid-template-columns:1fr;padding:24px}.scheme-offer h3{font-size:21px}}
+.scheme-offer .content{min-width:0}
+.scheme-offer li{min-width:0;overflow-wrap:break-word;word-break:break-word}
+.scheme-offer h3{overflow-wrap:break-word;word-break:break-word}
+@media (max-width:640px){.scheme-offer{grid-template-columns:1fr;padding:22px;gap:18px}.scheme-offer h3{font-size:19px;line-height:1.2}.scheme-offer .badge-lg{width:48px;height:48px;font-size:22px;border-radius:12px}.scheme-offer li{font-size:14.5px}.scheme-offer .kicker-amber{font-size:10.5px}}
 
 /* SALES ANGLE */
 .sales-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
