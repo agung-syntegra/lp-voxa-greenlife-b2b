@@ -187,9 +187,10 @@ section{padding:96px 0}
 .scheme-offer li::before{content:"✓";flex-shrink:0;width:24px;height:24px;border-radius:50%;background:var(--leaf);color:var(--forest);font-weight:800;font-family:var(--display);display:grid;place-items:center;font-size:13px;margin-top:1px}
 .scheme-offer li strong{color:#fff;font-weight:700}
 .scheme-offer .content{min-width:0}
-.scheme-offer li{min-width:0;overflow-wrap:break-word;word-break:break-word}
-.scheme-offer h3{overflow-wrap:break-word;word-break:break-word}
-@media (max-width:640px){.scheme-offer{grid-template-columns:1fr;padding:22px;gap:18px}.scheme-offer h3{font-size:19px;line-height:1.2}.scheme-offer .badge-lg{width:48px;height:48px;font-size:22px;border-radius:12px}.scheme-offer li{font-size:14.5px}.scheme-offer .kicker-amber{font-size:10.5px}}
+.scheme-offer li{min-width:0}
+.scheme-offer li > span{min-width:0;flex:1;overflow-wrap:anywhere}
+.scheme-offer h3{overflow-wrap:break-word}
+@media (max-width:640px){.scheme-offer{grid-template-columns:1fr;padding:22px;gap:18px}.scheme-offer h3{font-size:19px;line-height:1.2}.scheme-offer .badge-lg{width:44px;height:44px;font-size:20px;border-radius:10px}.scheme-offer li{font-size:14.5px}.scheme-offer .kicker-amber{font-size:10.5px}}
 
 /* SALES ANGLE */
 .sales-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
@@ -686,8 +687,8 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
         <span class="kicker-amber">Penawaran khusus</span>
         <h3>Peluang Kerja Sama yang Lebih Besar.</h3>
         <ul>
-          <li>Terbuka kesempatan menjadi <strong>mitra distributor khusus wilayah</strong> — mencakup area kabupaten, kota, atau provinsi tertentu.</li>
-          <li>Tersedia <strong>diskon harga khusus</strong> untuk distributor besar dengan volume order tinggi.</li>
+          <li><span>Terbuka kesempatan menjadi <strong>mitra distributor khusus wilayah</strong> — mencakup area kabupaten, kota, atau provinsi tertentu.</span></li>
+          <li><span>Tersedia <strong>diskon harga khusus</strong> untuk distributor besar dengan volume order tinggi.</span></li>
         </ul>
       </div>
     </div>
