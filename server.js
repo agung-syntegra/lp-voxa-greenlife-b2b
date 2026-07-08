@@ -6,7 +6,9 @@ const PORT = process.env.PORT || 5757;
 
 app.use(express.static(path.join(__dirname), {
   extensions: ['html'],
-  maxAge: '1h',
+  maxAge: 0,
+  etag: true,
+  lastModified: true,
 }));
 
 app.get('/health', (_req, res) => res.status(200).send('ok'));
