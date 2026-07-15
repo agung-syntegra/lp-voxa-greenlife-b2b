@@ -237,6 +237,9 @@ section{padding:96px 0}
 .partner-photo::after{content:"";position:absolute;left:5%;right:5%;top:24%;height:9%;background:repeating-linear-gradient(90deg,var(--pf-awning,var(--amber)) 0 14px,transparent 14px 24px);border-radius:4px 4px 0 0}
 .partner-sign{position:relative;z-index:1;background:rgba(255,255,255,.96);color:var(--forest);font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.03em;padding:9px 16px;border-radius:8px;margin-bottom:20%;text-transform:uppercase;text-align:center;line-height:1.15;max-width:78%;box-shadow:0 4px 12px rgba(0,0,0,.2)}
 .partner-badge{position:absolute;top:10px;right:10px;font-family:var(--mono);font-size:9px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:rgba(15,58,38,.85);color:var(--amber);padding:4px 8px;border-radius:999px;z-index:2}
+.partner-photo.has-photo{background:none}
+.partner-photo.has-photo::before,.partner-photo.has-photo::after{content:none}
+.partner-photo.has-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .partner-photo.pf-1{background:linear-gradient(180deg,#e0eddd 0%,#c4dcc0 55%,#a8c5a0 55%);--pf-building:#0f3a26;--pf-awning:#f2b91c}
 .partner-photo.pf-2{background:linear-gradient(180deg,#faf4dd 0%,#efe3b2 55%,#d8c584 55%);--pf-building:#7a3f14;--pf-awning:#0f3a26}
 .partner-photo.pf-3{background:linear-gradient(180deg,#dceff5 0%,#b8e0ea 55%,#8fc9d5 55%);--pf-building:#12432b;--pf-awning:#3fb968}
@@ -786,59 +789,53 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
     <button type="button" class="partner-btn partner-btn-next" id="partner-next" aria-label="Toko selanjutnya">›</button>
     <div class="partner-scroll" aria-label="Daftar toko mitra Voxa">
     <div class="partner-grid">
-      <!-- REPLACE: foto storefront mitra asli — ganti .partner-photo jadi <img> saat foto tersedia -->
       <div class="partner-card">
-        <div class="partner-photo pf-1">
-          <span class="partner-badge">Placeholder</span>
-          <span class="partner-sign">Wijaya Motor</span>
+        <div class="partner-photo has-photo">
+          <img src="img/partner-palembang.jpg" alt="Mitra VOXA — Palembang, Sumatera Selatan" loading="lazy" />
         </div>
         <div class="partner-info">
-          <h4>Toko Wijaya Motor</h4>
-          <p>Bandung · Jawa Barat</p>
+          <h4>Mitra VOXA</h4>
+          <p>Palembang · Sumatera Selatan</p>
         </div>
       </div>
 
       <div class="partner-card">
-        <div class="partner-photo pf-2">
-          <span class="partner-badge">Placeholder</span>
-          <span class="partner-sign">Rahmat Elektrik</span>
+        <div class="partner-photo has-photo">
+          <img src="img/partner-qiren.jpg" alt="Qiren Toys — Kabupaten Lebak, Banten" loading="lazy" />
         </div>
         <div class="partner-info">
-          <h4>Bengkel Rahmat Elektrik</h4>
-          <p>Yogyakarta · DIY</p>
+          <h4>Qiren Toys</h4>
+          <p>Kab. Lebak · Banten</p>
         </div>
       </div>
 
       <div class="partner-card">
-        <div class="partner-photo pf-3">
-          <span class="partner-badge">Placeholder</span>
-          <span class="partner-sign">Sinar Motor</span>
+        <div class="partner-photo has-photo">
+          <img src="img/partner-chellin.jpg" alt="Chellin Bike — Bengkulu" loading="lazy" />
         </div>
         <div class="partner-info">
-          <h4>Sinar Motor Elektrik</h4>
-          <p>Surabaya · Jawa Timur</p>
+          <h4>Chellin Bike</h4>
+          <p>Bengkulu</p>
         </div>
       </div>
 
       <div class="partner-card">
-        <div class="partner-photo pf-4">
-          <span class="partner-badge">Placeholder</span>
-          <span class="partner-sign">Duta Sepeda</span>
+        <div class="partner-photo has-photo">
+          <img src="img/partner-mmbike.jpg" alt="MM Bike — Kabupaten Tangerang, Banten" loading="lazy" />
         </div>
         <div class="partner-info">
-          <h4>Duta Sepeda Listrik</h4>
-          <p>Jakarta · DKI</p>
+          <h4>MM Bike</h4>
+          <p>Kab. Tangerang · Banten</p>
         </div>
       </div>
 
       <div class="partner-card">
-        <div class="partner-photo pf-5">
-          <span class="partner-badge">Placeholder</span>
-          <span class="partner-sign">Karya Muda</span>
+        <div class="partner-photo has-photo">
+          <img src="img/partner-chaerul.jpg" alt="Chaerul Toy — Kabupaten Lebak, Banten" loading="lazy" />
         </div>
         <div class="partner-info">
-          <h4>Karya Muda Elektrik</h4>
-          <p>Semarang · Jawa Tengah</p>
+          <h4>Chaerul Toy</h4>
+          <p>Kab. Lebak · Banten</p>
         </div>
       </div>
     </div>
@@ -846,7 +843,7 @@ footer{padding:56px 0 40px;background:var(--forest);color:rgba(255,255,255,.72)}
 
     </div>
 
-    <p class="partner-note">Contoh mitra untuk preview — foto &amp; data asli akan menyusul.</p>
+    <p class="partner-note">Jaringan mitra Voxa Greenlife terus berkembang di berbagai kota.</p>
   </div>
 </section>
 
